@@ -1,34 +1,27 @@
 {
-  "checked_at": "2026-11-28T14:53:07.230927+00:00",
-  "new_count": 4,
+  "checked_at": "2026-11-28T23:12:54.927093+00:00",
+  "new_count": 3,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "WHAT AN INSANE KNOCKOUT! 🚨😱 COLE CAMERON vs PHIL CARACAPPA! ⚡",
-      "url": "https://www.youtube.com/watch?v=hZAaXTTaocI",
-      "published": "2026-11-28T02:46:51+00:00"
+      "title": "EDUARDO PERALTA vs DERON CARLIS! One hell of a fight at BKFC FIGHT NIGHT KANSAS CITY! 😳🔥",
+      "url": "https://www.youtube.com/watch?v=NnTIRQkzIHA",
+      "published": "2026-11-28T22:57:54+00:00"
     },
     {
-      "channel_name": "Street Beefs",
+      "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "The crowd got really involved in this 🥊",
-      "url": "https://www.youtube.com/watch?v=-27YDaOd-ow",
-      "published": "2026-11-28T05:09:18+00:00"
+      "title": "DEVON SCHWAN CAME TO BRAWL! 😤💣",
+      "url": "https://www.youtube.com/watch?v=SvYVZF3ZGpI",
+      "published": "2026-11-28T20:45:58+00:00"
     },
     {
-      "channel_name": "Kling AI",
+      "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "Kling 4.0 Creator Highlights | 4K 10-bit HDR",
-      "url": "https://www.youtube.com/watch?v=Ju4SBGCQHnk",
-      "published": "2026-11-28T14:23:05+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "They're Making Robot Bees Now?",
-      "url": "https://www.youtube.com/watch?v=gUlFwEG_lD0",
-      "published": "2026-11-28T06:28:30+00:00"
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA",
+      "published": "2026-11-28T17:03:54+00:00"
     }
   ]
 }
