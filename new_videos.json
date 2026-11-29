@@ -1,5 +1,55 @@
 {
-  "checked_at": "2026-11-29T14:52:22.027446+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-11-29T23:36:11.584055+00:00",
+  "new_count": 7,
+  "videos": [
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "Weigh In: BKFC FIGHT NIGHT HERSHEY: PAGUE vs. RICHMAN | LIVE!",
+      "url": "https://www.youtube.com/watch?v=K5GSsQdl7iE",
+      "published": "2026-11-29T23:07:42+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "Countdown to BKFC FIGHT NIGHT HERSHEY: PAGUE vs. RICHMAN & FREE FIGHTS!",
+      "url": "https://www.youtube.com/watch?v=HfL8n7FhTiw",
+      "published": "2026-11-29T23:05:25+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "THE NIGHT ALESSIO SAKARA BECAME BKFC WORLD CHAMPION! 🏆",
+      "url": "https://www.youtube.com/watch?v=daICb2yD2ZI",
+      "published": "2026-11-29T19:31:53+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "*NEW* A Good Day To Watch Fights | STREETBEEFS ",
+      "url": "https://www.youtube.com/watch?v=sk2vd36W75o",
+      "published": "2026-11-29T19:11:30+00:00"
+    },
+    {
+      "channel_name": "Exploring With Josh",
+      "category": "猎奇",
+      "title": "Exploring the “Alcatraz Prison\" of Europe — Where the Sick Were Left to Die (Abandoned)",
+      "url": "https://www.youtube.com/watch?v=JgKbvlEcQTY",
+      "published": "2026-11-29T21:49:45+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "NVIDIA GTC DC starts on Tuesday. Who's ready?",
+      "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o",
+      "published": "2026-11-29T21:13:27+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "What AI Insiders Actually Expect In 2027",
+      "url": "https://www.youtube.com/watch?v=buOTDWCIoQg",
+      "published": "2026-11-29T20:00:12+00:00"
+    }
+  ]
 }
