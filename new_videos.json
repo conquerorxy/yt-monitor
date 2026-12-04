@@ -1,230 +1,167 @@
 {
-  "checked_at": "2026-12-03T14:18:47.299033+00:00",
-  "new_count": 32,
+  "checked_at": "2026-12-04T09:27:17.063342+00:00",
+  "new_count": 23,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "TWO MEN MADE OF STEEL! ⚔️ DUSTIN PAGUE vs RYAN PETERSEN — A FIGHT TO REMEMBER! 👊",
-      "url": "https://www.youtube.com/watch?v=zOJPynJmIJc",
-      "published": "2026-12-03T02:47:07+00:00"
+      "title": "JULIO PEREZ RODRIGUEZ vs LAMONT STAFFORD — WHAT A SCRAP! ⚔️🔥",
+      "url": "https://www.youtube.com/watch?v=gZMVnMImhos",
+      "published": "2026-12-04T03:22:47+00:00"
     },
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "RYAN REBER PUMMELS HIS OPPONENT AGAINST THE ROPES! 👊💥",
-      "url": "https://www.youtube.com/watch?v=H7F7gQBR9tg",
-      "published": "2026-12-03T01:03:23+00:00"
+      "title": "Weigh In: BKFC FIGHT NIGHT HERSHEY: PAGUE vs. RICHMAN | LIVE!",
+      "url": "https://www.youtube.com/watch?v=K5GSsQdl7iE",
+      "published": "2026-12-04T00:31:04+00:00"
     },
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "KNOCKED OUT COLD BY JANCARLOS RIVERA! 😳💀",
-      "url": "https://www.youtube.com/watch?v=OoJFH3WH3No",
-      "published": "2026-12-02T23:53:11+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "WHAT A KNOCKOUT FROM “EL ZAMBO”! 💣👊",
-      "url": "https://www.youtube.com/watch?v=62C4flBCWik",
-      "published": "2026-12-02T22:50:25+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "PERFECT TIMING FROM MATT “RAMBO” RUSSO! 🎯💥",
-      "url": "https://www.youtube.com/watch?v=VD0BUrVLlzg",
-      "published": "2026-12-02T22:01:53+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "MIKE RICHMAN vs JARED WARREN 🏆 44 seconds, two knockdowns, and a title-winning KO!",
-      "url": "https://www.youtube.com/watch?v=qmDWSVZawaw",
-      "published": "2026-12-02T20:47:08+00:00"
+      "title": "OUT COLD IN JUST 8 SECONDS! WHAT A BKFC DEBUT! ⚡💀",
+      "url": "https://www.youtube.com/watch?v=E6abCtalWb4",
+      "published": "2026-12-03T21:06:31+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Standing choke #mma",
-      "url": "https://www.youtube.com/watch?v=nVdQgkQTTSc",
-      "published": "2026-12-03T12:57:35+00:00"
+      "title": "Even the camera man had to step in 🫨🥊😬",
+      "url": "https://www.youtube.com/watch?v=jMlU0IJfeSI",
+      "published": "2026-12-04T03:36:35+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Had to stop this #mma",
-      "url": "https://www.youtube.com/watch?v=N_La4UhSesY",
-      "published": "2026-12-02T20:00:34+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "They Challenged STREETBEEFS on Home Turf",
-      "url": "https://www.youtube.com/watch?v=JM7snosk52s",
-      "published": "2026-12-02T19:21:05+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Ref acted quickly #mma",
-      "url": "https://www.youtube.com/watch?v=vM8QFdbUBHM",
-      "published": "2026-12-02T12:07:04+00:00"
+      "title": "Ref needed to stop this #mma",
+      "url": "https://www.youtube.com/watch?v=Y37_8wGSNoA",
+      "published": "2026-12-03T20:00:21+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
-      "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI",
-      "published": "2026-12-03T02:47:25+00:00"
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+      "published": "2026-12-04T07:00:38+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Building Pico Cam with Codex",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "published": "2026-12-03T01:06:40+00:00"
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+      "published": "2026-12-04T07:00:26+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Inside Quadrillion’s “research lab in a box”",
-      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
-      "published": "2026-12-02T23:49:37+00:00"
+      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+      "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+      "published": "2026-12-04T07:00:15+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Unleash your creativity with Codex",
-      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
-      "published": "2026-12-02T20:42:54+00:00"
+      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+      "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+      "published": "2026-12-04T07:00:12+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet your dot in ChatGPT | Will",
-      "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
-      "published": "2026-12-02T20:17:07+00:00"
+      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+      "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+      "published": "2026-12-04T07:00:10+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet your dot in ChatGPT | James",
-      "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
-      "published": "2026-12-02T20:17:05+00:00"
+      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI",
+      "published": "2026-12-04T03:46:51+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet your dot in ChatGPT | Keith",
-      "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
-      "published": "2026-12-02T20:17:03+00:00"
+      "title": "Built-in delegation with Decisions",
+      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+      "published": "2026-12-04T02:50:36+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet your dot in ChatGPT | Michael",
-      "url": "https://www.youtube.com/watch?v=Xt6HDJornW0",
-      "published": "2026-12-02T20:17:00+00:00"
+      "title": "Built-in delegation with Responses",
+      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+      "published": "2026-12-04T02:50:36+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet your dot in ChatGPT | Sarah",
-      "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU",
-      "published": "2026-12-02T20:16:57+00:00"
+      "title": "Evaluating GPT-Live",
+      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+      "published": "2026-12-04T02:50:36+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet the team. Meet your dot. | OpenAI at AWS re:Invent",
-      "url": "https://www.youtube.com/watch?v=_fbg1IIJGCg",
-      "published": "2026-12-02T19:40:11+00:00"
+      "title": "Client delegation",
+      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+      "published": "2026-12-04T02:50:36+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "An underrated way to use ChatGPT: From ideas to slides",
-      "url": "https://www.youtube.com/watch?v=sRJADuPyIC0",
-      "published": "2026-12-02T19:04:01+00:00"
+      "title": "Customizing GPT-Live",
+      "url": "https://www.youtube.com/watch?v=zi6kClQG76w",
+      "published": "2026-12-04T02:50:36+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
-      "published": "2026-12-02T18:10:30+00:00"
+      "title": "Build your first voice application with GPT-Live",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "published": "2026-12-04T02:50:20+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Dots are now available to Plus users worldwide.",
-      "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
-      "published": "2026-12-02T14:54:43+00:00"
+      "title": "Evolution of voice agents",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "published": "2026-12-04T02:50:07+00:00"
     },
     {
-      "channel_name": "NVIDIA",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "A familiar face at the NVIDIA booth. 👋",
-      "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI",
-      "published": "2026-12-02T16:35:32+00:00"
+      "title": "Meet GPT-Live",
+      "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+      "published": "2026-12-04T02:50:04+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Build Something Real with ChatGPT Sites",
+      "url": "https://www.youtube.com/watch?v=XpP1A9elAGU",
+      "published": "2026-12-04T01:00:17+00:00"
+    },
+    {
+      "channel_name": "Google DeepMind",
+      "category": "AI",
+      "title": "AI, jobs and the future of the economy",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "published": "2026-12-03T18:09:58+00:00"
     },
     {
       "channel_name": "Runway",
       "category": "AI",
-      "title": "Capture a scene from any angle.",
-      "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
-      "published": "2026-12-02T15:19:20+00:00"
+      "title": "How to Make a Movie Title Sequence with AI (10-Step Process)",
+      "url": "https://www.youtube.com/watch?v=kMOYLR8EPyc",
+      "published": "2026-12-03T14:41:39+00:00"
     },
     {
-      "channel_name": "Pika Labs",
+      "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "Fish Audio On Pika",
-      "url": "https://www.youtube.com/watch?v=oqXqnhxSCeE",
-      "published": "2026-12-03T00:03:03+00:00"
-    },
-    {
-      "channel_name": "Luma AI",
-      "category": "AI",
-      "title": "Luma - Upload your brand once, take it anywhere.",
-      "url": "https://www.youtube.com/watch?v=QNPb9MmEyuc",
-      "published": "2026-12-02T20:33:56+00:00"
-    },
-    {
-      "channel_name": "TheAIGRID",
-      "category": "AI",
-      "title": "Claude's New AI Breakthrough Is a Warning for Everyone",
-      "url": "https://www.youtube.com/watch?v=lR41BPcjxj8",
-      "published": "2026-12-03T00:30:10+00:00"
-    },
-    {
-      "channel_name": "MattVidPro AI",
-      "category": "AI",
-      "title": "Gemini 4 Live’s Realtime Video Understanding Is Genuinely Wild",
-      "url": "https://www.youtube.com/watch?v=IMpOxKCx0zo",
-      "published": "2026-12-02T23:27:49+00:00"
-    },
-    {
-      "channel_name": "Theoretically Media",
-      "category": "AI",
-      "title": "Seedance Goes VR & ByteDance Drops a Vision Pro Killer!",
-      "url": "https://www.youtube.com/watch?v=sFlaQb9MKao",
-      "published": "2026-12-02T20:38:23+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Making AI fluent in Cretan",
-      "url": "https://www.youtube.com/watch?v=OnC-sgSjvhU",
-      "published": "2026-12-02T15:20:09+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Huedini is one color palette for all your photos and videos.",
-      "url": "https://www.youtube.com/watch?v=Ic4yOvxCusM",
-      "published": "2026-12-02T15:04:34+00:00"
+      "title": "These Headphones Can Hear Your Silent Thoughts",
+      "url": "https://www.youtube.com/watch?v=XLluTk3LyKY",
+      "published": "2026-12-03T15:40:54+00:00"
     }
   ]
 }
