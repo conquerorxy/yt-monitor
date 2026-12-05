@@ -1,48 +1,34 @@
 {
-  "checked_at": "2026-12-04T20:11:47.222365+00:00",
-  "new_count": 6,
+  "checked_at": "2026-12-05T05:36:40.396356+00:00",
+  "new_count": 4,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "A NEW HEAVYWEIGHT THREAT? 👀 PAT CARROLL scores a second-round TKO! 👊💥",
-      "url": "https://www.youtube.com/watch?v=3g4rHx4E8WA",
-      "published": "2026-12-04T19:21:11+00:00"
+      "title": "Countdown to BKFC FIGHT NIGHT HERSHEY: PAGUE vs. RICHMAN & FREE FIGHTS!",
+      "url": "https://www.youtube.com/watch?v=HfL8n7FhTiw",
+      "published": "2026-12-05T01:51:58+00:00"
     },
     {
-      "channel_name": "Street Beefs",
+      "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "That shot to the body😳 #mma",
-      "url": "https://www.youtube.com/watch?v=v6f6B9vl13U",
-      "published": "2026-12-04T12:08:48+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Body shot dropped em #boxing",
-      "url": "https://www.youtube.com/watch?v=gVX0NYAk7ug",
-      "published": "2026-12-04T12:08:11+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Get started with dots in 5 minutes",
-      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-      "published": "2026-12-04T18:00:05+00:00"
+      "title": "ONE OF THE BEST KNOCKOUTS OF THE YEAR?! 😳💥",
+      "url": "https://www.youtube.com/watch?v=GfrkrDk8t80",
+      "published": "2026-12-04T20:58:06+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
       "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
-      "published": "2026-12-04T16:00:37+00:00"
+      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
+      "published": "2026-12-04T22:31:42+00:00"
     },
     {
-      "channel_name": "Google DeepMind",
+      "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
-      "published": "2026-12-04T14:51:39+00:00"
+      "title": "AI News: Did AI Just Break The Entire Internet?",
+      "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+      "published": "2026-12-04T20:20:12+00:00"
     }
   ]
 }
