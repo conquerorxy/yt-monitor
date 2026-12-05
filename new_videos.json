@@ -1,34 +1,41 @@
 {
-  "checked_at": "2026-12-05T05:36:40.396356+00:00",
-  "new_count": 4,
+  "checked_at": "2026-12-05T15:00:05.199799+00:00",
+  "new_count": 5,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "Countdown to BKFC FIGHT NIGHT HERSHEY: PAGUE vs. RICHMAN & FREE FIGHTS!",
-      "url": "https://www.youtube.com/watch?v=HfL8n7FhTiw",
-      "published": "2026-12-05T01:51:58+00:00"
+      "title": "BKFC FIGHT NIGHT HERSHEY: PAGUE vs RICHMAN | from the Giant Center",
+      "url": "https://www.youtube.com/watch?v=WndicMGwGno",
+      "published": "2026-12-05T06:08:59+00:00"
     },
     {
-      "channel_name": "BKFC",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "ONE OF THE BEST KNOCKOUTS OF THE YEAR?! 😳💥",
-      "url": "https://www.youtube.com/watch?v=GfrkrDk8t80",
-      "published": "2026-12-04T20:58:06+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
-      "published": "2026-12-04T22:31:42+00:00"
+      "title": "Was manhandling him #mma",
+      "url": "https://www.youtube.com/watch?v=IawAL-5WhZc",
+      "published": "2026-12-05T11:44:46+00:00"
     },
     {
       "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "AI News: Did AI Just Break The Entire Internet?",
-      "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
-      "published": "2026-12-04T20:20:12+00:00"
+      "title": "Did AI Just Break EVERYTHING??",
+      "url": "https://www.youtube.com/watch?v=MnpZBhxzFss",
+      "published": "2026-12-05T14:15:12+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "Manus AI built a FULL game and trailer...",
+      "url": "https://www.youtube.com/watch?v=JPbv050mJhQ",
+      "published": "2026-12-05T14:30:08+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "OpenAI's denies P=BQP  claims",
+      "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
+      "published": "2026-12-05T10:22:52+00:00"
     }
   ]
 }
