@@ -1,27 +1,41 @@
 {
-  "checked_at": "2026-12-06T15:00:07.000162+00:00",
-  "new_count": 3,
+  "checked_at": "2026-12-06T23:48:43.845692+00:00",
+  "new_count": 5,
   "videos": [
     {
-      "channel_name": "Street Beefs",
+      "channel_name": "Steve Ronin",
       "category": "猎奇",
-      "title": "High level submission #mma",
-      "url": "https://www.youtube.com/watch?v=l_H__3hcjRA",
-      "published": "2026-12-06T13:42:21+00:00"
+      "title": "The Cursed Ghost Village Japan Erased From Its Maps",
+      "url": "https://www.youtube.com/watch?v=wM4BmCADGWc",
+      "published": "2026-12-06T23:00:24+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "BRUTAL BKFC DEBUT! Turkish fighter MURAT KAZGAN scores 3 knockdowns in Round 1! 👊💥 #BKFC",
+      "url": "https://www.youtube.com/watch?v=aIMrbOBTFZU",
+      "published": "2026-12-06T19:00:22+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "*NEW* Death Sentence Brought Backup | STREETBEEFS",
-      "url": "https://www.youtube.com/watch?v=TqXVksTrXa4",
-      "published": "2026-12-06T05:25:51+00:00"
+      "title": "Ref needed to step in #mma",
+      "url": "https://www.youtube.com/watch?v=dkAbZ5kepdk",
+      "published": "2026-12-06T21:00:30+00:00"
     },
     {
-      "channel_name": "TheAIGRID",
+      "channel_name": "Exploring With Josh",
+      "category": "猎奇",
+      "title": "The Country That Was Never Supposed to Exist — Abandoned Buildings Everywhere",
+      "url": "https://www.youtube.com/watch?v=5XGHP9yHr18",
+      "published": "2026-12-06T20:15:26+00:00"
+    },
+    {
+      "channel_name": "MattVidPro AI",
       "category": "AI",
-      "title": "OpenAI And Anthropic Just Sounded The Alarm",
-      "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
-      "published": "2026-12-06T05:30:03+00:00"
+      "title": "Open Source Natural Speech Models: Haru VS Sophon",
+      "url": "https://www.youtube.com/watch?v=nBPzJZGrrxY",
+      "published": "2026-12-06T17:30:49+00:00"
     }
   ]
 }
