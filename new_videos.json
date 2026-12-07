@@ -1,20 +1,48 @@
 {
-  "checked_at": "2026-12-07T05:41:15.938650+00:00",
-  "new_count": 2,
+  "checked_at": "2026-12-07T18:05:53.365152+00:00",
+  "new_count": 6,
   "videos": [
     {
-      "channel_name": "BKFC",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "CHRISTINE VICENS vs JENNY SAVAGE! ⚔️ A wild exchange ends in a first-round finish! 👊💥",
-      "url": "https://www.youtube.com/watch?v=YCFqWaNFWdQ",
-      "published": "2026-12-07T03:43:29+00:00"
+      "title": "Ground and pound TKO #mma",
+      "url": "https://www.youtube.com/watch?v=qdmWzs3cEgU",
+      "published": "2026-12-07T12:03:23+00:00"
     },
     {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "HOWARD \"HD\" DAVIS vs DRAKO RODRIGUEZ! ⚔️ HD comes out on top at BKFC 78! 👊🔥",
-      "url": "https://www.youtube.com/watch?v=yUam3uhy7Fo",
-      "published": "2026-12-07T02:37:54+00:00"
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "22 questions with the person behind the 🤗",
+      "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE",
+      "published": "2026-12-07T17:24:37+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
+      "url": "https://www.youtube.com/watch?v=eftyt10Yg-4",
+      "published": "2026-12-07T17:00:30+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+      "published": "2026-12-07T17:00:01+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "This Robot Punches FOR YOU?!",
+      "url": "https://www.youtube.com/watch?v=F3-3L9NtaeY",
+      "published": "2026-12-07T15:56:34+00:00"
+    },
+    {
+      "channel_name": "Theoretically Media",
+      "category": "AI",
+      "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
+      "url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
+      "published": "2026-12-07T16:01:52+00:00"
     }
   ]
 }
