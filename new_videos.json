@@ -1,48 +1,90 @@
 {
-  "checked_at": "2026-12-07T18:05:53.365152+00:00",
-  "new_count": 6,
+  "checked_at": "2026-12-08T09:21:22.678054+00:00",
+  "new_count": 12,
   "videos": [
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "TOTAL DOMINATION FROM GORJAN \"GOGO\" SLAVESKI! 👊 GORJAN SLAVESKI vs JA'FAR FORTT! ⚔️",
+      "url": "https://www.youtube.com/watch?v=RKmOXoh5j7E",
+      "published": "2026-12-08T00:51:03+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "CONOR MCGREGOR & ADIN ROSS REACT TO EL ZAMBO'S KNOCKOUT! 🤯💥",
+      "url": "https://www.youtube.com/watch?v=Bb57Kh5vSDw",
+      "published": "2026-12-07T23:35:26+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "WHAT A KNOCKOUT FROM BABA YAGA! 😳 BRYCE HENRY vs CARLOS TRINIDAD-SNAKE! ⚔️",
+      "url": "https://www.youtube.com/watch?v=Hdwysf-KbB4",
+      "published": "2026-12-07T21:52:13+00:00"
+    },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Ground and pound TKO #mma",
-      "url": "https://www.youtube.com/watch?v=qdmWzs3cEgU",
-      "published": "2026-12-07T12:03:23+00:00"
+      "title": "Ref needed to stop this #mma",
+      "url": "https://www.youtube.com/watch?v=1JVes5AVc8g",
+      "published": "2026-12-07T21:00:05+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "published": "2026-12-07T20:26:37+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "22 questions with the person behind the 🤗",
-      "url": "https://www.youtube.com/watch?v=4LVEgiv-SjE",
-      "published": "2026-12-07T17:24:37+00:00"
+      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
+      "published": "2026-12-08T01:51:13+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "Sovereign AI starts with the data and infrastructure. #NVIDIADGX #AI",
-      "url": "https://www.youtube.com/watch?v=eftyt10Yg-4",
-      "published": "2026-12-07T17:00:30+00:00"
+      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
+      "published": "2026-12-08T00:14:47+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
-      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
-      "published": "2026-12-07T17:00:01+00:00"
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+      "published": "2026-12-07T22:57:00+00:00"
     },
     {
-      "channel_name": "Matt Wolfe",
+      "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "This Robot Punches FOR YOU?!",
-      "url": "https://www.youtube.com/watch?v=F3-3L9NtaeY",
-      "published": "2026-12-07T15:56:34+00:00"
+      "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
+      "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc",
+      "published": "2026-12-07T21:46:45+00:00"
     },
     {
-      "channel_name": "Theoretically Media",
+      "channel_name": "Pika Labs",
       "category": "AI",
-      "title": "The Wildest AI Film Trailer You'll See Today: Terminator Dragon (HappyWan)",
-      "url": "https://www.youtube.com/watch?v=ELwBuZq2dbo",
-      "published": "2026-12-07T16:01:52+00:00"
+      "title": "HappyWan on Pika",
+      "url": "https://www.youtube.com/watch?v=gRWVL_zeRw8",
+      "published": "2026-12-07T22:28:06+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "MASSIVE AI NEWS : OpenAI Employees Quit, Google Achieves RSI,  Seedance 2.5 Beaten, And More",
+      "url": "https://www.youtube.com/watch?v=kf5MgZdGbEU",
+      "published": "2026-12-08T03:50:10+00:00"
+    },
+    {
+      "channel_name": "MattVidPro AI",
+      "category": "AI",
+      "title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5",
+      "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
+      "published": "2026-12-07T21:18:46+00:00"
     }
   ]
 }
