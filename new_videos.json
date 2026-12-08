@@ -1,90 +1,76 @@
 {
-  "checked_at": "2026-12-08T09:21:22.678054+00:00",
-  "new_count": 12,
+  "checked_at": "2026-12-08T22:55:01.128434+00:00",
+  "new_count": 10,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "TOTAL DOMINATION FROM GORJAN \"GOGO\" SLAVESKI! 👊 GORJAN SLAVESKI vs JA'FAR FORTT! ⚔️",
-      "url": "https://www.youtube.com/watch?v=RKmOXoh5j7E",
-      "published": "2026-12-08T00:51:03+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "CONOR MCGREGOR & ADIN ROSS REACT TO EL ZAMBO'S KNOCKOUT! 🤯💥",
-      "url": "https://www.youtube.com/watch?v=Bb57Kh5vSDw",
-      "published": "2026-12-07T23:35:26+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "WHAT A KNOCKOUT FROM BABA YAGA! 😳 BRYCE HENRY vs CARLOS TRINIDAD-SNAKE! ⚔️",
-      "url": "https://www.youtube.com/watch?v=Hdwysf-KbB4",
-      "published": "2026-12-07T21:52:13+00:00"
+      "title": "FRANCESCO RICCHI vs ULY DIAZ! 🇮🇹👊 RICCHI wins the interim BKFC middleweight title! 🏆 #BKFC",
+      "url": "https://www.youtube.com/watch?v=LvKY60T0Unk",
+      "published": "2026-12-08T22:12:18+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Ref needed to stop this #mma",
-      "url": "https://www.youtube.com/watch?v=1JVes5AVc8g",
-      "published": "2026-12-07T21:00:05+00:00"
+      "title": "Standing choke #mma",
+      "url": "https://www.youtube.com/watch?v=DSa5_NkqGlY",
+      "published": "2026-12-08T21:00:10+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "Grade A whooping #mma",
+      "url": "https://www.youtube.com/watch?v=uqMHS7v3MsA",
+      "published": "2026-12-08T12:12:41+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
-      "published": "2026-12-07T20:26:37+00:00"
+      "title": "How Sierra used Codex to test 100+ pull requests",
+      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+      "published": "2026-12-08T18:38:59+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How Sierra built role-based access control in 2 days with Codex",
+      "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw",
+      "published": "2026-12-08T18:37:36+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How ChatGPT saved my wedding",
+      "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA",
+      "published": "2026-12-08T15:42:57+00:00"
+    },
+    {
+      "channel_name": "Google DeepMind",
+      "category": "AI",
+      "title": "Nano Banana 3: Built for creative work",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "published": "2026-12-08T16:56:53+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
-      "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
-      "published": "2026-12-08T01:51:13+00:00"
+      "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+      "url": "https://www.youtube.com/watch?v=rlro5E4qhkw",
+      "published": "2026-12-08T17:54:40+00:00"
     },
     {
-      "channel_name": "NVIDIA",
+      "channel_name": "Runway",
       "category": "AI",
-      "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
-      "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
-      "published": "2026-12-08T00:14:47+00:00"
+      "title": "Nano Banana 3 just raised the bar for AI images",
+      "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+      "published": "2026-12-08T17:48:23+00:00"
     },
     {
-      "channel_name": "NVIDIA",
+      "channel_name": "ElevenLabs",
       "category": "AI",
-      "title": "Securing AI Agents With Open Models and Real-Time Controls",
-      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
-      "published": "2026-12-07T22:57:00+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "NVIDIA GTC Washington, D.C. 2026 | Event Highlights",
-      "url": "https://www.youtube.com/watch?v=qZKrIWPAMtc",
-      "published": "2026-12-07T21:46:45+00:00"
-    },
-    {
-      "channel_name": "Pika Labs",
-      "category": "AI",
-      "title": "HappyWan on Pika",
-      "url": "https://www.youtube.com/watch?v=gRWVL_zeRw8",
-      "published": "2026-12-07T22:28:06+00:00"
-    },
-    {
-      "channel_name": "TheAIGRID",
-      "category": "AI",
-      "title": "MASSIVE AI NEWS : OpenAI Employees Quit, Google Achieves RSI,  Seedance 2.5 Beaten, And More",
-      "url": "https://www.youtube.com/watch?v=kf5MgZdGbEU",
-      "published": "2026-12-08T03:50:10+00:00"
-    },
-    {
-      "channel_name": "MattVidPro AI",
-      "category": "AI",
-      "title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5",
-      "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
-      "published": "2026-12-07T21:18:46+00:00"
+      "title": "Introducing Memory and Routines in ElevenAgents",
+      "url": "https://www.youtube.com/watch?v=FS0qdw5rO4M",
+      "published": "2026-12-08T16:15:33+00:00"
     }
   ]
 }
