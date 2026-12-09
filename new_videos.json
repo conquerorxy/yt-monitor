@@ -1,76 +1,62 @@
 {
-  "checked_at": "2026-12-08T22:55:01.128434+00:00",
-  "new_count": 10,
+  "checked_at": "2026-12-09T08:58:57.273824+00:00",
+  "new_count": 8,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "FRANCESCO RICCHI vs ULY DIAZ! 🇮🇹👊 RICCHI wins the interim BKFC middleweight title! 🏆 #BKFC",
-      "url": "https://www.youtube.com/watch?v=LvKY60T0Unk",
-      "published": "2026-12-08T22:12:18+00:00"
+      "title": "BABA YAGA PLAYS CHESS BETWEEN ROUNDS, THEN FINISHES THE FIGHT! ♟️👊💥",
+      "url": "https://www.youtube.com/watch?v=j53dPxY7iDA",
+      "published": "2026-12-09T03:44:46+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "HOWARD DAVIS vs JIMMIE RIVERA! ⚔️🔥 A wild BKFC debut battle ends in a DRAW! 👊💥",
+      "url": "https://www.youtube.com/watch?v=SoE3RqXpOV4",
+      "published": "2026-12-09T00:49:28+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Standing choke #mma",
-      "url": "https://www.youtube.com/watch?v=DSa5_NkqGlY",
-      "published": "2026-12-08T21:00:10+00:00"
+      "title": "HE IS DEATH SENTENCE!!!",
+      "url": "https://www.youtube.com/watch?v=IqPOV4qclPU",
+      "published": "2026-12-09T04:21:38+00:00"
     },
     {
-      "channel_name": "Street Beefs",
+      "channel_name": "Kentucky Ballistics",
       "category": "猎奇",
-      "title": "Grade A whooping #mma",
-      "url": "https://www.youtube.com/watch?v=uqMHS7v3MsA",
-      "published": "2026-12-08T12:12:41+00:00"
+      "title": "A 50 BMG With A “Built-In” Silencer ??? (Integrally Suppressed 50 BMG)",
+      "url": "https://www.youtube.com/watch?v=YjcYe2WbTDs",
+      "published": "2026-12-08T23:01:37+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How Sierra used Codex to test 100+ pull requests",
-      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
-      "published": "2026-12-08T18:38:59+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How Sierra built role-based access control in 2 days with Codex",
-      "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw",
-      "published": "2026-12-08T18:37:36+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How ChatGPT saved my wedding",
-      "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA",
-      "published": "2026-12-08T15:42:57+00:00"
-    },
-    {
-      "channel_name": "Google DeepMind",
-      "category": "AI",
-      "title": "Nano Banana 3: Built for creative work",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "published": "2026-12-08T16:56:53+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
-      "url": "https://www.youtube.com/watch?v=rlro5E4qhkw",
-      "published": "2026-12-08T17:54:40+00:00"
+      "title": "Now available: ChatGPT for Real Estate",
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "published": "2026-12-08T23:25:27+00:00"
     },
     {
       "channel_name": "Runway",
       "category": "AI",
-      "title": "Nano Banana 3 just raised the bar for AI images",
-      "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
-      "published": "2026-12-08T17:48:23+00:00"
+      "title": "First Look at HappyWan | Runway",
+      "url": "https://www.youtube.com/watch?v=r7la6t59MWo",
+      "published": "2026-12-08T23:18:55+00:00"
     },
     {
-      "channel_name": "ElevenLabs",
+      "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "Introducing Memory and Routines in ElevenAgents",
-      "url": "https://www.youtube.com/watch?v=FS0qdw5rO4M",
-      "published": "2026-12-08T16:15:33+00:00"
+      "title": "The Singularity Is Here. EVERYTHING Changes Now.",
+      "url": "https://www.youtube.com/watch?v=GfDAqrf31mg",
+      "published": "2026-12-09T05:45:56+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "AI JUST broke reality...",
+      "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
+      "published": "2026-12-09T01:22:46+00:00"
     }
   ]
 }
