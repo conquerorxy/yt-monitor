@@ -1,160 +1,83 @@
 {
-  "checked_at": "2026-12-10T02:06:33.168088+00:00",
-  "new_count": 22,
+  "checked_at": "2026-12-10T21:45:47.694310+00:00",
+  "new_count": 11,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "PICTURE-PERFECT STRAIGHT RIGHT! 🎯💥",
-      "url": "https://www.youtube.com/watch?v=QwhIP7KgoUE",
-      "published": "2026-12-10T01:39:57+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "VIKING BRAWL! ⚔️🔥 JUSTIN WALTERS drops ART DRISCOLL 3 times before a brutal KO! 💥",
-      "url": "https://www.youtube.com/watch?v=45u6JG5E994",
-      "published": "2026-12-10T00:47:57+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "RHINO GOES ON A RAMPAGE! 🦏💥 BRANDON ALFANO scores a brutal KO in his BKFC debut! 👊🔥",
-      "url": "https://www.youtube.com/watch?v=CGwBvLL6-lQ",
-      "published": "2026-12-09T22:27:56+00:00"
+      "title": "HOWARD DAVIS vs SEAN WILSON! ⚔️🔥 A WILD BARE-KNUCKLE BATTLE IN MIAMI! 👊💥",
+      "url": "https://www.youtube.com/watch?v=vDdjhXPuh4s",
+      "published": "2026-12-10T02:58:43+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "*NEW* Nothing on TV? We Got You | STREETBEEFS",
-      "url": "https://www.youtube.com/watch?v=Qyg55wZOVAc",
-      "published": "2026-12-10T00:13:50+00:00"
+      "title": "That was wild #mma",
+      "url": "https://www.youtube.com/watch?v=K1Wb065KAs0",
+      "published": "2026-12-10T14:37:49+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Crazy submission #mma",
-      "url": "https://www.youtube.com/watch?v=b1dvbUb9qKY",
-      "published": "2026-12-09T20:00:24+00:00"
+      "title": "Ref needed to step in #mma #streetbeefs",
+      "url": "https://www.youtube.com/watch?v=5DfFOIs0gLI",
+      "published": "2026-12-10T12:12:08+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Winner via exaustion #mma",
-      "url": "https://www.youtube.com/watch?v=th8phME21xQ",
-      "published": "2026-12-09T12:37:21+00:00"
+      "title": "Heavy blows last second #mma #streetbeefs",
+      "url": "https://www.youtube.com/watch?v=J7nGAxIWmX8",
+      "published": "2026-12-10T12:11:08+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Build decision workflows with Decisions API",
-      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-      "published": "2026-12-09T21:33:10+00:00"
+      "title": "You & Dot",
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "published": "2026-12-10T19:07:27+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-      "url": "https://www.youtube.com/watch?v=Inf8K0wTALQ",
-      "published": "2026-12-09T18:14:05+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How coding agents like Codex are expanding Netlify’s audience",
-      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
-      "published": "2026-12-09T18:10:59+00:00"
+      "title": "Getting started with ChatGPT Space",
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "published": "2026-12-10T17:00:02+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "Driving Mission Impact in Government With Accelerated Computing",
-      "url": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
-      "published": "2026-12-10T00:36:20+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
-      "url": "https://www.youtube.com/watch?v=7af1WflDD2U",
-      "published": "2026-12-09T22:18:23+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
-      "url": "https://www.youtube.com/watch?v=-bVgfKB3t-g",
-      "published": "2026-12-09T20:36:14+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "How to Use AI to Accelerate Quantum Computing",
-      "url": "https://www.youtube.com/watch?v=wPoXRWqbUe4",
-      "published": "2026-12-09T17:30:50+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "How is AI changing molecular discovery?",
-      "url": "https://www.youtube.com/watch?v=1gU7bYJtAag",
-      "published": "2026-12-09T16:41:34+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Advancing Autonomous Vehicle Safety with NVIDIA Halos",
-      "url": "https://www.youtube.com/watch?v=T7MbX0Lcnrc",
-      "published": "2026-12-09T16:33:33+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
-      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
-      "published": "2026-12-09T16:15:32+00:00"
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
+      "published": "2026-12-10T18:45:59+00:00"
     },
     {
       "channel_name": "Pika Labs",
       "category": "AI",
-      "title": "Nano Banana 3 on Pika",
-      "url": "https://www.youtube.com/watch?v=1jb9S9Szpv0",
-      "published": "2026-12-09T18:27:04+00:00"
+      "title": "Magi-2 on Pika",
+      "url": "https://www.youtube.com/watch?v=9GUg5EjPrMA",
+      "published": "2026-12-10T19:48:36+00:00"
     },
     {
-      "channel_name": "Luma AI",
+      "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "How I Make Professional Video Ads With AI",
-      "url": "https://www.youtube.com/watch?v=PT3R7QO9P_E",
-      "published": "2026-12-09T22:39:54+00:00"
+      "title": "Top AI Labs Are QUITTING AI Research",
+      "url": "https://www.youtube.com/watch?v=XG5WMRCHYNY",
+      "published": "2026-12-10T05:30:19+00:00"
     },
     {
-      "channel_name": "Matt Wolfe",
+      "channel_name": "Theoretically Media",
       "category": "AI",
-      "title": "Honest review of the \"most realistic\" AI ever...",
-      "url": "https://www.youtube.com/watch?v=tFy9VPSs1Xw",
-      "published": "2026-12-09T20:00:15+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "Sneaky AI Breakthroughs Everybody Missed",
-      "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-      "published": "2026-12-09T15:30:31+00:00"
+      "title": "How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)",
+      "url": "https://www.youtube.com/watch?v=wDAAiRA0N_U",
+      "published": "2026-12-10T15:40:52+00:00"
     },
     {
       "channel_name": "ElevenLabs",
       "category": "AI",
-      "title": "Meet Orbit",
-      "url": "https://www.youtube.com/watch?v=HSGeSRGG1zQ",
-      "published": "2026-12-09T22:02:25+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Introducing ElevenAI: Meeting notes and dictation for teams",
-      "url": "https://www.youtube.com/watch?v=DBbOIG3m3Sc",
-      "published": "2026-12-09T16:03:41+00:00"
+      "title": "Introducing Voice Changer v2",
+      "url": "https://www.youtube.com/watch?v=8dmiaYh0cMk",
+      "published": "2026-12-10T15:05:05+00:00"
     }
   ]
 }
