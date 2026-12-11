@@ -1,83 +1,97 @@
 {
-  "checked_at": "2026-12-10T21:45:47.694310+00:00",
-  "new_count": 11,
+  "checked_at": "2026-12-11T13:08:41.362006+00:00",
+  "new_count": 13,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "HOWARD DAVIS vs SEAN WILSON! ⚔️🔥 A WILD BARE-KNUCKLE BATTLE IN MIAMI! 👊💥",
-      "url": "https://www.youtube.com/watch?v=vDdjhXPuh4s",
-      "published": "2026-12-10T02:58:43+00:00"
+      "title": "HD IS BACK! 👊🔥 HOWARD DAVIS vs ELVIN BRITO at BKFC 97 HOLLYWOOD! Who's ready? 👀",
+      "url": "https://www.youtube.com/watch?v=hxF-o09kDwc",
+      "published": "2026-12-11T02:51:18+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "Weigh In: BKFC FIGHT BKFC 97 HOLLYWOOD HENRY vs COLLARD",
+      "url": "https://www.youtube.com/watch?v=tPQkV-1goDE",
+      "published": "2026-12-11T00:33:24+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "LIGHTNING-FAST HANDS FROM ANDREW STRODE! ⚡👊",
+      "url": "https://www.youtube.com/watch?v=2Q_upiYmtRE",
+      "published": "2026-12-10T23:31:53+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "INSANE KNOCKOUT! 🤯💥 CORY CHAPMAN lands a brutal right-left combo to finish LEWIS DIXON! 👊",
+      "url": "https://www.youtube.com/watch?v=57GzpIBVl6o",
+      "published": "2026-12-10T21:59:04+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "That was wild #mma",
-      "url": "https://www.youtube.com/watch?v=K1Wb065KAs0",
-      "published": "2026-12-10T14:37:49+00:00"
+      "title": "Good submission #mma",
+      "url": "https://www.youtube.com/watch?v=nmg1HywYAYw",
+      "published": "2026-12-11T12:12:18+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Ref needed to step in #mma #streetbeefs",
-      "url": "https://www.youtube.com/watch?v=5DfFOIs0gLI",
-      "published": "2026-12-10T12:12:08+00:00"
+      "title": "Ik he felt that 🥊😳",
+      "url": "https://www.youtube.com/watch?v=l3kjVapGC3w",
+      "published": "2026-12-11T04:02:24+00:00"
     },
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Heavy blows last second #mma #streetbeefs",
-      "url": "https://www.youtube.com/watch?v=J7nGAxIWmX8",
-      "published": "2026-12-10T12:11:08+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
+      "channel_name": "Google DeepMind",
       "category": "AI",
-      "title": "You & Dot",
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
-      "published": "2026-12-10T19:07:27+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Getting started with ChatGPT Space",
-      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
-      "published": "2026-12-10T17:00:02+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
-      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
-      "published": "2026-12-10T18:45:59+00:00"
-    },
-    {
-      "channel_name": "Pika Labs",
-      "category": "AI",
-      "title": "Magi-2 on Pika",
-      "url": "https://www.youtube.com/watch?v=9GUg5EjPrMA",
-      "published": "2026-12-10T19:48:36+00:00"
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
+      "published": "2026-12-11T12:24:09+00:00"
     },
     {
       "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "Top AI Labs Are QUITTING AI Research",
-      "url": "https://www.youtube.com/watch?v=XG5WMRCHYNY",
-      "published": "2026-12-10T05:30:19+00:00"
-    },
-    {
-      "channel_name": "Theoretically Media",
-      "category": "AI",
-      "title": "How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)",
-      "url": "https://www.youtube.com/watch?v=wDAAiRA0N_U",
-      "published": "2026-12-10T15:40:52+00:00"
+      "title": "AI Just Started Talking In a Language Humans Can’t Understand",
+      "url": "https://www.youtube.com/watch?v=VTDYoA8lCxI",
+      "published": "2026-12-11T00:45:25+00:00"
     },
     {
       "channel_name": "ElevenLabs",
       "category": "AI",
-      "title": "Introducing Voice Changer v2",
-      "url": "https://www.youtube.com/watch?v=8dmiaYh0cMk",
-      "published": "2026-12-10T15:05:05+00:00"
+      "title": "Patrick Darling: Singing Again at Abbey Road | Impact Album",
+      "url": "https://www.youtube.com/watch?v=6m6ODOTBgxo",
+      "published": "2026-12-11T11:08:16+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "Barbara Bergin: Back on Stage in Her Own Voice | Impact Album",
+      "url": "https://www.youtube.com/watch?v=yxYVd3BKOkA",
+      "published": "2026-12-11T11:00:24+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "EYE VDJ MASA: The DJ Who Found His Singing Voice | Impact Album",
+      "url": "https://www.youtube.com/watch?v=Fx-VUfrrwLs",
+      "published": "2026-12-11T11:00:14+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "Klienci UniCredit korzystają z agentów AI ElevenLabs w aplikacji ponad 3 razy częściej niż zakładano",
+      "url": "https://www.youtube.com/watch?v=4kyX58Auoro",
+      "published": "2026-12-11T07:00:30+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents at more than 3x the bank's target",
+      "url": "https://www.youtube.com/watch?v=rk8kC-Egj0Y",
+      "published": "2026-12-11T07:00:16+00:00"
     }
   ]
 }
