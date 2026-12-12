@@ -1,97 +1,139 @@
 {
-  "checked_at": "2026-12-11T13:08:41.362006+00:00",
-  "new_count": 13,
+  "checked_at": "2026-12-12T09:01:52.060881+00:00",
+  "new_count": 19,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "HD IS BACK! 👊🔥 HOWARD DAVIS vs ELVIN BRITO at BKFC 97 HOLLYWOOD! Who's ready? 👀",
-      "url": "https://www.youtube.com/watch?v=hxF-o09kDwc",
-      "published": "2026-12-11T02:51:18+00:00"
+      "title": "Post-Event Press Conference: BKFC 97 HOLLYWOOD | LIVE!",
+      "url": "https://www.youtube.com/watch?v=rpOd0vaRoRw",
+      "published": "2026-12-12T05:03:00+00:00"
     },
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "Weigh In: BKFC FIGHT BKFC 97 HOLLYWOOD HENRY vs COLLARD",
-      "url": "https://www.youtube.com/watch?v=tPQkV-1goDE",
-      "published": "2026-12-11T00:33:24+00:00"
+      "title": "BKFC 97 HOLLYWOOD Full Pay Per View Event | Live!",
+      "url": "https://www.youtube.com/watch?v=rFPmWqZThiQ",
+      "published": "2026-12-12T04:28:14+00:00"
     },
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "LIGHTNING-FAST HANDS FROM ANDREW STRODE! ⚡👊",
-      "url": "https://www.youtube.com/watch?v=2Q_upiYmtRE",
-      "published": "2026-12-10T23:31:53+00:00"
-    },
-    {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "INSANE KNOCKOUT! 🤯💥 CORY CHAPMAN lands a brutal right-left combo to finish LEWIS DIXON! 👊",
-      "url": "https://www.youtube.com/watch?v=57GzpIBVl6o",
-      "published": "2026-12-10T21:59:04+00:00"
+      "title": "Countdown to BKFC 97 HOLLYWOOD: HENRY vs COLLARD & FREE FIGHTS",
+      "url": "https://www.youtube.com/watch?v=vdqL-OeEh5w",
+      "published": "2026-12-12T01:06:44+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Good submission #mma",
-      "url": "https://www.youtube.com/watch?v=nmg1HywYAYw",
-      "published": "2026-12-11T12:12:18+00:00"
+      "title": "This was smooth 🥊",
+      "url": "https://www.youtube.com/watch?v=HFfnbw_2NJg",
+      "published": "2026-12-12T03:09:03+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Ik he felt that 🥊😳",
-      "url": "https://www.youtube.com/watch?v=l3kjVapGC3w",
-      "published": "2026-12-11T04:02:24+00:00"
+      "title": "He could’ve won the fight until… #mma",
+      "url": "https://www.youtube.com/watch?v=jiWDRpsjstw",
+      "published": "2026-12-11T20:00:35+00:00"
     },
     {
-      "channel_name": "Google DeepMind",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
-      "published": "2026-12-11T12:24:09+00:00"
+      "title": "GPT-6.3 Astra at work",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "published": "2026-12-11T22:21:53+00:00"
     },
     {
-      "channel_name": "TheAIGRID",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "AI Just Started Talking In a Language Humans Can’t Understand",
-      "url": "https://www.youtube.com/watch?v=VTDYoA8lCxI",
-      "published": "2026-12-11T00:45:25+00:00"
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "published": "2026-12-11T21:26:27+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "published": "2026-12-11T21:07:55+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "GPT-6.3 Astra made this entire video",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "published": "2026-12-11T19:26:15+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "published": "2026-12-11T19:22:27+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "published": "2026-12-11T18:59:32+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Breaking world records with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+      "published": "2026-12-11T15:14:45+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "published": "2026-12-11T20:30:17+00:00"
+    },
+    {
+      "channel_name": "MattVidPro AI",
+      "category": "AI",
+      "title": "Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt",
+      "url": "https://www.youtube.com/watch?v=j0HGMlQw75Y",
+      "published": "2026-12-11T23:22:15+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "This is blowing my mind (GPT-6.3 Astra)",
+      "url": "https://www.youtube.com/watch?v=-HajZWdnZ-s",
+      "published": "2026-12-12T02:06:52+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "AI News: 5 Things That Blew My Mind This Week",
+      "url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+      "published": "2026-12-11T20:15:34+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "OpenAI's first \"PERSISTENT\" model is here...",
+      "url": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
+      "published": "2026-12-12T00:49:58+00:00"
+    },
+    {
+      "channel_name": "Theoretically Media",
+      "category": "AI",
+      "title": "Midjourney V9 Stuns, Nano Banana 3 & a FREE AI Video Fix!",
+      "url": "https://www.youtube.com/watch?v=LTcHXdNneqQ",
+      "published": "2026-12-11T18:31:18+00:00"
     },
     {
       "channel_name": "ElevenLabs",
       "category": "AI",
-      "title": "Patrick Darling: Singing Again at Abbey Road | Impact Album",
-      "url": "https://www.youtube.com/watch?v=6m6ODOTBgxo",
-      "published": "2026-12-11T11:08:16+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Barbara Bergin: Back on Stage in Her Own Voice | Impact Album",
-      "url": "https://www.youtube.com/watch?v=yxYVd3BKOkA",
-      "published": "2026-12-11T11:00:24+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "EYE VDJ MASA: The DJ Who Found His Singing Voice | Impact Album",
-      "url": "https://www.youtube.com/watch?v=Fx-VUfrrwLs",
-      "published": "2026-12-11T11:00:14+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Klienci UniCredit korzystają z agentów AI ElevenLabs w aplikacji ponad 3 razy częściej niż zakładano",
-      "url": "https://www.youtube.com/watch?v=4kyX58Auoro",
-      "published": "2026-12-11T07:00:30+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents at more than 3x the bank's target",
-      "url": "https://www.youtube.com/watch?v=rk8kC-Egj0Y",
-      "published": "2026-12-11T07:00:16+00:00"
+      "title": "Introducing the ElevenCreative MCP for Claude, ChatGPT and Grok Build",
+      "url": "https://www.youtube.com/watch?v=3iMvbU5kNG4",
+      "published": "2026-12-11T15:31:13+00:00"
     }
   ]
 }
