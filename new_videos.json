@@ -1,139 +1,27 @@
 {
-  "checked_at": "2026-12-12T09:01:52.060881+00:00",
-  "new_count": 19,
+  "checked_at": "2026-12-13T03:42:12.357700+00:00",
+  "new_count": 3,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "Post-Event Press Conference: BKFC 97 HOLLYWOOD | LIVE!",
-      "url": "https://www.youtube.com/watch?v=rpOd0vaRoRw",
-      "published": "2026-12-12T05:03:00+00:00"
+      "title": "EL ZAMBO'S ROAD TO GOLD! 👊💥 LEONARDO PERDOMO vs BIG BEN ROTHWELL at KM7! 🏆",
+      "url": "https://www.youtube.com/watch?v=VVLMkPZ27Lc",
+      "published": "2026-12-13T02:30:33+00:00"
     },
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "BKFC 97 HOLLYWOOD Full Pay Per View Event | Live!",
-      "url": "https://www.youtube.com/watch?v=rFPmWqZThiQ",
-      "published": "2026-12-12T04:28:14+00:00"
+      "title": "MOHAWK NEVER LET UP! 👊 ESTEBAN RODRIGUEZ vs JAQUIS WILLIAMS at BKFC 43! 💥",
+      "url": "https://www.youtube.com/watch?v=qNwf0I2eFQo",
+      "published": "2026-12-12T23:59:59+00:00"
     },
     {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "Countdown to BKFC 97 HOLLYWOOD: HENRY vs COLLARD & FREE FIGHTS",
-      "url": "https://www.youtube.com/watch?v=vdqL-OeEh5w",
-      "published": "2026-12-12T01:06:44+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "This was smooth 🥊",
-      "url": "https://www.youtube.com/watch?v=HFfnbw_2NJg",
-      "published": "2026-12-12T03:09:03+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "He could’ve won the fight until… #mma",
-      "url": "https://www.youtube.com/watch?v=jiWDRpsjstw",
-      "published": "2026-12-11T20:00:35+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
+      "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "GPT-6.3 Astra at work",
-      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
-      "published": "2026-12-11T22:21:53+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
-      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
-      "published": "2026-12-11T21:26:27+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Audio and Video Understanding in GPT-6.3 Astra",
-      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
-      "published": "2026-12-11T21:07:55+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "GPT-6.3 Astra made this entire video",
-      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
-      "published": "2026-12-11T19:26:15+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
-      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
-      "published": "2026-12-11T19:22:27+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Introducing GPT-6.3 Astra",
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-      "published": "2026-12-11T18:59:32+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Breaking world records with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
-      "published": "2026-12-11T15:14:45+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
-      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
-      "published": "2026-12-11T20:30:17+00:00"
-    },
-    {
-      "channel_name": "MattVidPro AI",
-      "category": "AI",
-      "title": "Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt",
-      "url": "https://www.youtube.com/watch?v=j0HGMlQw75Y",
-      "published": "2026-12-11T23:22:15+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "This is blowing my mind (GPT-6.3 Astra)",
-      "url": "https://www.youtube.com/watch?v=-HajZWdnZ-s",
-      "published": "2026-12-12T02:06:52+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "AI News: 5 Things That Blew My Mind This Week",
-      "url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
-      "published": "2026-12-11T20:15:34+00:00"
-    },
-    {
-      "channel_name": "Wes Roth",
-      "category": "AI",
-      "title": "OpenAI's first \"PERSISTENT\" model is here...",
-      "url": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
-      "published": "2026-12-12T00:49:58+00:00"
-    },
-    {
-      "channel_name": "Theoretically Media",
-      "category": "AI",
-      "title": "Midjourney V9 Stuns, Nano Banana 3 & a FREE AI Video Fix!",
-      "url": "https://www.youtube.com/watch?v=LTcHXdNneqQ",
-      "published": "2026-12-11T18:31:18+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Introducing the ElevenCreative MCP for Claude, ChatGPT and Grok Build",
-      "url": "https://www.youtube.com/watch?v=3iMvbU5kNG4",
-      "published": "2026-12-11T15:31:13+00:00"
+      "title": "GPT-6.3 Just Changed What AI Can Do",
+      "url": "https://www.youtube.com/watch?v=ybkDwSREx3E",
+      "published": "2026-12-12T11:15:32+00:00"
     }
   ]
 }
