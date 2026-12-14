@@ -1,20 +1,34 @@
 {
-  "checked_at": "2026-12-13T20:43:50.847840+00:00",
-  "new_count": 2,
+  "checked_at": "2026-12-14T11:55:38.631594+00:00",
+  "new_count": 4,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "POLISH POWER! 💥🔥 PAWEL WERSZYNIN DELIVERS A BRUTAL KO IN HIS BKFC DEBUT! 👊",
-      "url": "https://www.youtube.com/watch?v=ybP0rTHmuf8",
-      "published": "2026-12-13T18:45:58+00:00"
+      "title": "BRYAN DURAN vs KASIM RUFFIN! 👊🔥 DURAN BOUNCES BACK AHEAD OF KAI STEWART REMATCH!",
+      "url": "https://www.youtube.com/watch?v=LPPyIWO98as",
+      "published": "2026-12-14T01:50:50+00:00"
     },
     {
-      "channel_name": "Exploring With Josh",
+      "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "We Found Hitler's Secret Underground Bunker (Nazi Treasure Inside)",
-      "url": "https://www.youtube.com/watch?v=wLXCfFJYMQM",
-      "published": "2026-12-13T17:59:07+00:00"
+      "title": "ONE OF BKFC'S FASTEST KOs! 🤯💥 DALVIN BLAIR ENDS IT WITH HIS FIRST RIGHT HAND! 👊",
+      "url": "https://www.youtube.com/watch?v=mWEJ7m5Inhs",
+      "published": "2026-12-14T00:06:47+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
+      "url": "https://www.youtube.com/watch?v=KTdwmDSdLws",
+      "published": "2026-12-13T23:15:20+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Self driving car that’s half the price of Tesla?!",
+      "url": "https://www.youtube.com/watch?v=z3k6g6RjQ9g",
+      "published": "2026-12-14T03:03:22+00:00"
     }
   ]
 }
