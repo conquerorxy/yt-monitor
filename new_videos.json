@@ -1,111 +1,167 @@
 {
-  "checked_at": "2026-12-15T09:21:24.398074+00:00",
-  "new_count": 15,
+  "checked_at": "2026-12-16T05:28:26.088025+00:00",
+  "new_count": 23,
   "videos": [
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "They had to stop this",
-      "url": "https://www.youtube.com/watch?v=ckYKZWf_vKE",
-      "published": "2026-12-15T06:35:14+00:00"
+      "title": "*NEW* A Completely Reasonable Amount of Fights | STREETBEEFS",
+      "url": "https://www.youtube.com/watch?v=Cgk2MouzO9s",
+      "published": "2026-12-16T05:02:01+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Protect yourself at all times #mma",
-      "url": "https://www.youtube.com/watch?v=rSK0lNJcJBA",
-      "published": "2026-12-14T12:10:40+00:00"
+      "title": "Choke was locked in",
+      "url": "https://www.youtube.com/watch?v=o-mxgaRac50",
+      "published": "2026-12-16T03:45:39+00:00"
+    },
+    {
+      "channel_name": "Kentucky Ballistics",
+      "category": "猎奇",
+      "title": "The Flint-Glock (The Most Cursed Pistol Ever ???)",
+      "url": "https://www.youtube.com/watch?v=fWx6ikbsjrE",
+      "published": "2026-12-15T23:04:12+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
-      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
-      "published": "2026-12-15T00:13:44+00:00"
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+      "published": "2026-12-15T19:30:15+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
-      "published": "2026-12-14T22:52:47+00:00"
+      "title": "Make ChatGPT sound like you",
+      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+      "published": "2026-12-15T18:00:41+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet Skydive in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-      "published": "2026-12-14T19:52:50+00:00"
+      "title": "From notes to polished work with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+      "published": "2026-12-15T18:00:41+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-      "published": "2026-12-14T19:31:56+00:00"
+      "title": "Let ChatGPT take on the work you do often",
+      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+      "published": "2026-12-15T18:00:41+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
-      "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4",
-      "published": "2026-12-14T16:04:39+00:00"
+      "title": "Connect ChatGPT to your work",
+      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+      "published": "2026-12-15T18:00:41+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "LVMH and OpenAI | Bringing AI to every Maison",
-      "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
-      "published": "2026-12-14T16:01:46+00:00"
+      "title": "Collaborate with your team and ChatGPT",
+      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+      "published": "2026-12-15T18:00:41+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Get more out of ChatGPT at work",
+      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
+      "published": "2026-12-15T18:00:41+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Getting started with Tax Checkup in ChatGPT",
+      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
+      "published": "2026-12-15T17:16:18+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
+      "url": "https://www.youtube.com/watch?v=wSk3_fZnWbw",
+      "published": "2026-12-15T17:02:59+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How a CodeRabbit designer used Codex to ship on day one",
+      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
+      "published": "2026-12-15T16:55:52+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Designing a Drone from Scratch with Codex",
+      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno",
+      "published": "2026-12-15T16:43:37+00:00"
     },
     {
       "channel_name": "Google DeepMind",
       "category": "AI",
-      "title": "Behind the scenes of Dear Upstairs Neighbors",
-      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
-      "published": "2026-12-14T21:03:59+00:00"
+      "title": "Making a track with Mathame and Lyria 4",
+      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+      "published": "2026-12-15T17:57:04+00:00"
+    },
+    {
+      "channel_name": "Runway",
+      "category": "AI",
+      "title": "Nano Banana 3 is live on Runway",
+      "url": "https://www.youtube.com/watch?v=AZdomrjj3BA",
+      "published": "2026-12-15T15:37:46+00:00"
     },
     {
       "channel_name": "Kling AI",
       "category": "AI",
-      "title": "The City Has 45 Seconds | Kling 4.5 Preview",
-      "url": "https://www.youtube.com/watch?v=-FIY1MrDv-Y",
-      "published": "2026-12-15T00:00:17+00:00"
+      "title": "Try Draft Mode in Kling 4.5 Preview.",
+      "url": "https://www.youtube.com/watch?v=oCa2mR-ZrTM",
+      "published": "2026-12-16T03:18:54+00:00"
     },
     {
       "channel_name": "Kling AI",
       "category": "AI",
-      "title": "S-O-D-A | Kling 4.5 Preview",
-      "url": "https://www.youtube.com/watch?v=Qa1LZOZQmok",
-      "published": "2026-12-14T17:00:31+00:00"
+      "title": "45 Seconds of Us | Kling 4.5 Preview",
+      "url": "https://www.youtube.com/watch?v=6G0bhpXgOaE",
+      "published": "2026-12-15T15:00:26+00:00"
     },
     {
-      "channel_name": "Kling AI",
+      "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "ACTION REDEFINED | Kling 4.5 Preview",
-      "url": "https://www.youtube.com/watch?v=xYfSYzJkx2A",
-      "published": "2026-12-14T14:49:40+00:00"
+      "title": "OpenAI's Skydive Just Changed AI Forever OpenAI's Skydive Just Changed AI Forever",
+      "url": "https://www.youtube.com/watch?v=uvo91vHjwg4",
+      "published": "2026-12-15T21:00:03+00:00"
     },
     {
       "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
-      "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
-      "published": "2026-12-15T00:08:48+00:00"
+      "title": "Rage Prompting My New Game",
+      "url": "https://www.youtube.com/watch?v=i21gDfPCJHI",
+      "published": "2026-12-15T23:31:36+00:00"
     },
     {
       "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "This “Evil” AI App Just Raised $70M",
-      "url": "https://www.youtube.com/watch?v=3OWGetv_zGk",
-      "published": "2026-12-14T15:24:39+00:00"
+      "title": "New AI model made for your PHONE (no WiFi needed!)",
+      "url": "https://www.youtube.com/watch?v=arDChGn9LJI",
+      "published": "2026-12-15T16:20:02+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "OpenAI's Skydive is WILD...",
+      "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs",
+      "published": "2026-12-15T12:58:01+00:00"
     },
     {
       "channel_name": "ElevenLabs",
       "category": "AI",
-      "title": "What's new in ElevenAgents Architect",
-      "url": "https://www.youtube.com/watch?v=xWX-tEisn6M",
-      "published": "2026-12-14T19:39:53+00:00"
+      "title": "Introducing Eleven Dubbing v2.5",
+      "url": "https://www.youtube.com/watch?v=6jYgX526zS8",
+      "published": "2026-12-15T16:12:21+00:00"
     }
   ]
 }
