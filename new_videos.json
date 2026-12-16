@@ -1,146 +1,69 @@
 {
-  "checked_at": "2026-12-16T05:28:26.088025+00:00",
-  "new_count": 23,
+  "checked_at": "2026-12-16T16:35:02.602207+00:00",
+  "new_count": 24,
   "videos": [
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "*NEW* A Completely Reasonable Amount of Fights | STREETBEEFS",
-      "url": "https://www.youtube.com/watch?v=Cgk2MouzO9s",
-      "published": "2026-12-16T05:02:01+00:00"
-    },
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Choke was locked in",
-      "url": "https://www.youtube.com/watch?v=o-mxgaRac50",
-      "published": "2026-12-16T03:45:39+00:00"
-    },
-    {
-      "channel_name": "Kentucky Ballistics",
-      "category": "猎奇",
-      "title": "The Flint-Glock (The Most Cursed Pistol Ever ???)",
-      "url": "https://www.youtube.com/watch?v=fWx6ikbsjrE",
-      "published": "2026-12-15T23:04:12+00:00"
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+      "published": "2026-12-16T09:30:28+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
-      "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
-      "published": "2026-12-15T19:30:15+00:00"
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+      "published": "2026-12-16T09:30:27+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Make ChatGPT sound like you",
-      "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
-      "published": "2026-12-15T18:00:41+00:00"
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "published": "2026-12-16T09:30:25+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "From notes to polished work with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
-      "published": "2026-12-15T18:00:41+00:00"
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "published": "2026-12-16T09:30:11+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Let ChatGPT take on the work you do often",
-      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
-      "published": "2026-12-15T18:00:41+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Connect ChatGPT to your work",
-      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
-      "published": "2026-12-15T18:00:41+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Collaborate with your team and ChatGPT",
-      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
-      "published": "2026-12-15T18:00:41+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Get more out of ChatGPT at work",
-      "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
-      "published": "2026-12-15T18:00:41+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Getting started with Tax Checkup in ChatGPT",
-      "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
-      "published": "2026-12-15T17:16:18+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
-      "url": "https://www.youtube.com/watch?v=wSk3_fZnWbw",
-      "published": "2026-12-15T17:02:59+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How a CodeRabbit designer used Codex to ship on day one",
-      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
-      "published": "2026-12-15T16:55:52+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Designing a Drone from Scratch with Codex",
-      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno",
-      "published": "2026-12-15T16:43:37+00:00"
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "published": "2026-12-16T09:30:10+00:00"
     },
     {
       "channel_name": "Google DeepMind",
       "category": "AI",
-      "title": "Making a track with Mathame and Lyria 4",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "published": "2026-12-15T17:57:04+00:00"
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "published": "2026-12-16T12:05:24+00:00"
     },
     {
-      "channel_name": "Runway",
+      "channel_name": "Google DeepMind",
       "category": "AI",
-      "title": "Nano Banana 3 is live on Runway",
-      "url": "https://www.youtube.com/watch?v=AZdomrjj3BA",
-      "published": "2026-12-15T15:37:46+00:00"
-    },
-    {
-      "channel_name": "Kling AI",
-      "category": "AI",
-      "title": "Try Draft Mode in Kling 4.5 Preview.",
-      "url": "https://www.youtube.com/watch?v=oCa2mR-ZrTM",
-      "published": "2026-12-16T03:18:54+00:00"
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "published": "2026-12-16T10:28:33+00:00"
     },
     {
       "channel_name": "Kling AI",
       "category": "AI",
-      "title": "45 Seconds of Us | Kling 4.5 Preview",
-      "url": "https://www.youtube.com/watch?v=6G0bhpXgOaE",
-      "published": "2026-12-15T15:00:26+00:00"
+      "title": "One reference sheet. A whole animated story.",
+      "url": "https://www.youtube.com/watch?v=3sBLubJse0w",
+      "published": "2026-12-16T14:00:11+00:00"
     },
     {
-      "channel_name": "TheAIGRID",
+      "channel_name": "Kling AI",
       "category": "AI",
-      "title": "OpenAI's Skydive Just Changed AI Forever OpenAI's Skydive Just Changed AI Forever",
-      "url": "https://www.youtube.com/watch?v=uvo91vHjwg4",
-      "published": "2026-12-15T21:00:03+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "Rage Prompting My New Game",
-      "url": "https://www.youtube.com/watch?v=i21gDfPCJHI",
-      "published": "2026-12-15T23:31:36+00:00"
+      "title": "Animation Redefined. Now Open to All.",
+      "url": "https://www.youtube.com/watch?v=PsKCdnXH3zY",
+      "published": "2026-12-16T09:17:14+00:00"
     },
     {
       "channel_name": "Matt Wolfe",
@@ -150,18 +73,102 @@
       "published": "2026-12-15T16:20:02+00:00"
     },
     {
-      "channel_name": "Wes Roth",
+      "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "OpenAI's Skydive is WILD...",
-      "url": "https://www.youtube.com/watch?v=9Vebs9oBbqs",
-      "published": "2026-12-15T12:58:01+00:00"
+      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
+      "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
+      "published": "2026-12-15T00:08:48+00:00"
     },
     {
-      "channel_name": "ElevenLabs",
+      "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "Introducing Eleven Dubbing v2.5",
-      "url": "https://www.youtube.com/watch?v=6jYgX526zS8",
-      "published": "2026-12-15T16:12:21+00:00"
+      "title": "This “Evil” AI App Just Raised $70M",
+      "url": "https://www.youtube.com/watch?v=3OWGetv_zGk",
+      "published": "2026-12-14T15:24:39+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Self driving car that’s half the price of Tesla?!",
+      "url": "https://www.youtube.com/watch?v=z3k6g6RjQ9g",
+      "published": "2026-12-14T03:03:22+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "This is blowing my mind (GPT-6.3 Astra)",
+      "url": "https://www.youtube.com/watch?v=-HajZWdnZ-s",
+      "published": "2026-12-12T02:06:52+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "AI News: 5 Things That Blew My Mind This Week",
+      "url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+      "published": "2026-12-11T20:15:34+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Honest review of the \"most realistic\" AI ever...",
+      "url": "https://www.youtube.com/watch?v=tFy9VPSs1Xw",
+      "published": "2026-12-09T20:00:15+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Sneaky AI Breakthroughs Everybody Missed",
+      "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+      "published": "2026-12-09T15:30:31+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Real Steel in Real Life!",
+      "url": "https://www.youtube.com/watch?v=F3-3L9NtaeY",
+      "published": "2026-12-07T15:56:34+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "HUGE AI Encryption Scandal Explained",
+      "url": "https://www.youtube.com/watch?v=MnpZBhxzFss",
+      "published": "2026-12-05T14:15:12+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "AI News: Did AI Just Break The Entire Internet?",
+      "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+      "published": "2026-12-04T20:20:12+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "These Headphones Can Hear Your Silent Thoughts",
+      "url": "https://www.youtube.com/watch?v=XLluTk3LyKY",
+      "published": "2026-12-03T15:40:54+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "3D Printing in OPEN SPACE?!",
+      "url": "https://www.youtube.com/watch?v=7URsZ4F9BNs",
+      "published": "2026-11-30T16:02:33+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "They're Making Robot Bees Now?",
+      "url": "https://www.youtube.com/watch?v=gUlFwEG_lD0",
+      "published": "2026-11-28T06:28:30+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "Get Your Uber Eats Via Drone",
+      "url": "https://www.youtube.com/watch?v=4omPdu3mAEE",
+      "published": "2026-11-27T01:01:54+00:00"
     }
   ]
 }
