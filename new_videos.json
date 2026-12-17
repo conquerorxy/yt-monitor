@@ -1,34 +1,62 @@
 {
-  "checked_at": "2026-12-17T12:12:46.589067+00:00",
-  "new_count": 4,
+  "checked_at": "2026-12-17T21:41:38.146773+00:00",
+  "new_count": 8,
   "videos": [
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "published": "2026-12-17T09:09:39+00:00"
+      "title": "Calling your dot from Apple CarPlay",
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+      "published": "2026-12-17T20:13:07+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "published": "2026-12-17T04:55:00+00:00"
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+      "published": "2026-12-17T18:00:11+00:00"
+    },
+    {
+      "channel_name": "Google DeepMind",
+      "category": "AI",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "published": "2026-12-17T18:00:28+00:00"
+    },
+    {
+      "channel_name": "Google DeepMind",
+      "category": "AI",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "published": "2026-12-17T12:10:42+00:00"
     },
     {
       "channel_name": "NVIDIA",
       "category": "AI",
-      "title": "Building More Efficient AI Factories from Design to Production",
-      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
-      "published": "2026-12-17T11:00:10+00:00"
+      "title": "Build it before you build it. ✈️",
+      "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg",
+      "published": "2026-12-17T14:00:04+00:00"
     },
     {
-      "channel_name": "Wes Roth",
+      "channel_name": "Pika Labs",
       "category": "AI",
-      "title": "Google's Gemini Titanium is WILD...",
-      "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
-      "published": "2026-12-17T07:52:46+00:00"
+      "title": "HappyWan Prime 4k on Pika",
+      "url": "https://www.youtube.com/watch?v=k1tODsTcy-E",
+      "published": "2026-12-17T20:47:00+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Google's New AI Is Too Dangerous To Release",
+      "url": "https://www.youtube.com/watch?v=N5IF_eai8fA",
+      "published": "2026-12-17T15:00:32+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "Introducing Eleven Lipsync",
+      "url": "https://www.youtube.com/watch?v=BvrOZOhvGhE",
+      "published": "2026-12-17T16:15:36+00:00"
     }
   ]
 }
