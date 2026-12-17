@@ -1,20 +1,34 @@
 {
-  "checked_at": "2026-12-17T04:13:45.875861+00:00",
-  "new_count": 2,
+  "checked_at": "2026-12-17T12:12:46.589067+00:00",
+  "new_count": 4,
   "videos": [
     {
-      "channel_name": "Steve Ronin",
-      "category": "猎奇",
-      "title": "We Found Japan's Cursed Inunaki Tunnel",
-      "url": "https://www.youtube.com/watch?v=SkYbHmTqcI8",
-      "published": "2026-12-17T01:00:00+00:00"
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "published": "2026-12-17T09:09:39+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Messi asks ChatGPT to plan a family vacation",
-      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck",
-      "published": "2026-12-16T23:39:22+00:00"
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+      "published": "2026-12-17T04:55:00+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+      "published": "2026-12-17T11:00:10+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "Google's Gemini Titanium is WILD...",
+      "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
+      "published": "2026-12-17T07:52:46+00:00"
     }
   ]
 }
