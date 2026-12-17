@@ -1,55 +1,20 @@
 {
-  "checked_at": "2026-12-16T23:41:47.012672+00:00",
-  "new_count": 7,
+  "checked_at": "2026-12-17T04:13:45.875861+00:00",
+  "new_count": 2,
   "videos": [
     {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "How Brex is testing OpenAI Daybreak for security reviews",
-      "url": "https://www.youtube.com/watch?v=qGPcbMvx6ew",
-      "published": "2026-12-16T16:38:28+00:00"
+      "channel_name": "Steve Ronin",
+      "category": "猎奇",
+      "title": "We Found Japan's Cursed Inunaki Tunnel",
+      "url": "https://www.youtube.com/watch?v=SkYbHmTqcI8",
+      "published": "2026-12-17T01:00:00+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
-      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
-      "published": "2026-12-16T16:37:59+00:00"
-    },
-    {
-      "channel_name": "Google DeepMind",
-      "category": "AI",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "published": "2026-12-16T18:15:50+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "Let's See What AI Can Do Today",
-      "url": "https://www.youtube.com/watch?v=QOscc5DLlRQ",
-      "published": "2026-12-16T20:02:29+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "ChatGPT Just Changed How I Use My Computer",
-      "url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
-      "published": "2026-12-16T19:58:28+00:00"
-    },
-    {
-      "channel_name": "Theoretically Media",
-      "category": "AI",
-      "title": "The Wildest AI Film You'll See Today (Meta Muse Video 2)",
-      "url": "https://www.youtube.com/watch?v=bneyafInHyg",
-      "published": "2026-12-16T22:05:46+00:00"
-    },
-    {
-      "channel_name": "ElevenLabs",
-      "category": "AI",
-      "title": "Introducing Voice Design v4",
-      "url": "https://www.youtube.com/watch?v=nl2CfnVTwtQ",
-      "published": "2026-12-16T21:42:54+00:00"
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "url": "https://www.youtube.com/watch?v=7XmtxeF4mck",
+      "published": "2026-12-16T23:39:22+00:00"
     }
   ]
 }
