@@ -1,41 +1,69 @@
 {
-  "checked_at": "2026-12-18T17:14:02.391970+00:00",
-  "new_count": 5,
+  "checked_at": "2026-12-18T21:29:20.361682+00:00",
+  "new_count": 9,
   "videos": [
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Ref needed to stop it #mma",
-      "url": "https://www.youtube.com/watch?v=EFgzkJg7R7Q",
-      "published": "2026-12-18T12:34:40+00:00"
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
+      "published": "2026-12-18T19:52:10+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Meet Live Video in ChatGPT Voice",
-      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-      "published": "2026-12-18T16:24:12+00:00"
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc",
+      "published": "2026-12-18T19:50:56+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "GPT-Live 1.2 is here",
-      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-      "published": "2026-12-18T16:24:05+00:00"
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "published": "2026-12-18T19:00:27+00:00"
     },
     {
-      "channel_name": "NVIDIA",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Happy holidays from all of us at NVIDIA.",
-      "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA",
-      "published": "2026-12-18T15:08:00+00:00"
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg",
+      "published": "2026-12-18T18:00:34+00:00"
     },
     {
-      "channel_name": "Kling AI",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Into the World of Dreams | Kling 4.5 Preview Creator Highlights",
-      "url": "https://www.youtube.com/watch?v=4kPoNJW-9NY",
-      "published": "2026-12-18T11:42:08+00:00"
+      "title": "ChatGPT for Marketing | Market beyond your means",
+      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+      "published": "2026-12-18T17:11:39+00:00"
+    },
+    {
+      "channel_name": "Pika Labs",
+      "category": "AI",
+      "title": "Seedance 2.6 on Pika",
+      "url": "https://www.youtube.com/watch?v=fwEA1STKJss",
+      "published": "2026-12-18T19:55:36+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "AI News: We Got A Flood of New AI This Week!",
+      "url": "https://www.youtube.com/watch?v=shv234jzvXY",
+      "published": "2026-12-18T19:09:21+00:00"
+    },
+    {
+      "channel_name": "Theoretically Media",
+      "category": "AI",
+      "title": "Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)",
+      "url": "https://www.youtube.com/watch?v=MAkBpsgcjeY",
+      "published": "2026-12-18T17:53:36+00:00"
+    },
+    {
+      "channel_name": "ElevenLabs",
+      "category": "AI",
+      "title": "Introducing Apps in ElevenCreative",
+      "url": "https://www.youtube.com/watch?v=FsqrvvVH0f8",
+      "published": "2026-12-18T20:05:26+00:00"
     }
   ]
 }
