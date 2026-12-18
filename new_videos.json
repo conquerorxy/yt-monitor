@@ -1,62 +1,69 @@
 {
-  "checked_at": "2026-12-17T21:41:38.146773+00:00",
-  "new_count": 8,
+  "checked_at": "2026-12-18T03:34:08.386983+00:00",
+  "new_count": 9,
   "videos": [
     {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Calling your dot from Apple CarPlay",
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-      "published": "2026-12-17T20:13:07+00:00"
+      "channel_name": "Exploring With Josh",
+      "category": "猎奇",
+      "title": "Ive Been Keeping This a Secret...",
+      "url": "https://www.youtube.com/watch?v=jJ08jPq1qr4",
+      "published": "2026-12-17T22:39:23+00:00"
     },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
-      "published": "2026-12-17T18:00:11+00:00"
+      "title": "Access your dot on Apple Watch",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "published": "2026-12-18T02:54:31+00:00"
     },
     {
-      "channel_name": "Google DeepMind",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "published": "2026-12-17T18:00:28+00:00"
+      "title": "What’s new for ChatGPT plugin developers",
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+      "published": "2026-12-18T01:18:17+00:00"
     },
     {
-      "channel_name": "Google DeepMind",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "published": "2026-12-17T12:10:42+00:00"
+      "title": "Keep the day moving | with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+      "published": "2026-12-17T22:32:30+00:00"
     },
     {
-      "channel_name": "NVIDIA",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Build it before you build it. ✈️",
-      "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg",
-      "published": "2026-12-17T14:00:04+00:00"
+      "title": "Make a thought a thing | with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+      "published": "2026-12-17T22:32:30+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+      "published": "2026-12-17T22:32:30+00:00"
     },
     {
       "channel_name": "Pika Labs",
       "category": "AI",
-      "title": "HappyWan Prime 4k on Pika",
-      "url": "https://www.youtube.com/watch?v=k1tODsTcy-E",
-      "published": "2026-12-17T20:47:00+00:00"
+      "title": "3D Models on Pika",
+      "url": "https://www.youtube.com/watch?v=pptg130z0WE",
+      "published": "2026-12-18T00:07:11+00:00"
     },
     {
       "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "Google's New AI Is Too Dangerous To Release",
-      "url": "https://www.youtube.com/watch?v=N5IF_eai8fA",
-      "published": "2026-12-17T15:00:32+00:00"
+      "title": "AI Just Started Playing Video Games By Itself",
+      "url": "https://www.youtube.com/watch?v=agDFzP-CH9w",
+      "published": "2026-12-18T03:30:22+00:00"
     },
     {
-      "channel_name": "ElevenLabs",
+      "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "Introducing Eleven Lipsync",
-      "url": "https://www.youtube.com/watch?v=BvrOZOhvGhE",
-      "published": "2026-12-17T16:15:36+00:00"
+      "title": "3 ChatGPT \"Skydive\" Tricks You Need to Try!",
+      "url": "https://www.youtube.com/watch?v=gPHHwIfr_7Y",
+      "published": "2026-12-17T21:39:05+00:00"
     }
   ]
 }
