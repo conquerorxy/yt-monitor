@@ -1,69 +1,27 @@
 {
-  "checked_at": "2026-12-18T03:34:08.386983+00:00",
-  "new_count": 9,
+  "checked_at": "2026-12-18T11:51:30.225484+00:00",
+  "new_count": 3,
   "videos": [
     {
-      "channel_name": "Exploring With Josh",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "Ive Been Keeping This a Secret...",
-      "url": "https://www.youtube.com/watch?v=jJ08jPq1qr4",
-      "published": "2026-12-17T22:39:23+00:00"
+      "title": "They really put on a show 🥊",
+      "url": "https://www.youtube.com/watch?v=Wa56BPoucIM",
+      "published": "2026-12-18T04:00:08+00:00"
     },
     {
-      "channel_name": "OpenAI",
+      "channel_name": "Kling AI",
       "category": "AI",
-      "title": "Access your dot on Apple Watch",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "published": "2026-12-18T02:54:31+00:00"
+      "title": "Anime at Full Throttle | Kling 4.5 Preview Creator Highlights",
+      "url": "https://www.youtube.com/watch?v=EmuJgn0pNuo",
+      "published": "2026-12-18T11:26:17+00:00"
     },
     {
-      "channel_name": "OpenAI",
+      "channel_name": "Kling AI",
       "category": "AI",
-      "title": "What’s new for ChatGPT plugin developers",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-      "published": "2026-12-18T01:18:17+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Keep the day moving | with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "published": "2026-12-17T22:32:30+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Make a thought a thing | with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "published": "2026-12-17T22:32:30+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-      "published": "2026-12-17T22:32:30+00:00"
-    },
-    {
-      "channel_name": "Pika Labs",
-      "category": "AI",
-      "title": "3D Models on Pika",
-      "url": "https://www.youtube.com/watch?v=pptg130z0WE",
-      "published": "2026-12-18T00:07:11+00:00"
-    },
-    {
-      "channel_name": "TheAIGRID",
-      "category": "AI",
-      "title": "AI Just Started Playing Video Games By Itself",
-      "url": "https://www.youtube.com/watch?v=agDFzP-CH9w",
-      "published": "2026-12-18T03:30:22+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "3 ChatGPT \"Skydive\" Tricks You Need to Try!",
-      "url": "https://www.youtube.com/watch?v=gPHHwIfr_7Y",
-      "published": "2026-12-17T21:39:05+00:00"
+      "title": "Fantasy Unleashed | Kling 4.5 Preview Creator Highlights",
+      "url": "https://www.youtube.com/watch?v=-Pt9vxzUm0g",
+      "published": "2026-12-18T07:41:49+00:00"
     }
   ]
 }
