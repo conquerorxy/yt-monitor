@@ -1,27 +1,41 @@
 {
-  "checked_at": "2026-12-18T11:51:30.225484+00:00",
-  "new_count": 3,
+  "checked_at": "2026-12-18T17:14:02.391970+00:00",
+  "new_count": 5,
   "videos": [
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "They really put on a show 🥊",
-      "url": "https://www.youtube.com/watch?v=Wa56BPoucIM",
-      "published": "2026-12-18T04:00:08+00:00"
+      "title": "Ref needed to stop it #mma",
+      "url": "https://www.youtube.com/watch?v=EFgzkJg7R7Q",
+      "published": "2026-12-18T12:34:40+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Meet Live Video in ChatGPT Voice",
+      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+      "published": "2026-12-18T16:24:12+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "GPT-Live 1.2 is here",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+      "published": "2026-12-18T16:24:05+00:00"
+    },
+    {
+      "channel_name": "NVIDIA",
+      "category": "AI",
+      "title": "Happy holidays from all of us at NVIDIA.",
+      "url": "https://www.youtube.com/watch?v=Ot1dzVRdrNA",
+      "published": "2026-12-18T15:08:00+00:00"
     },
     {
       "channel_name": "Kling AI",
       "category": "AI",
-      "title": "Anime at Full Throttle | Kling 4.5 Preview Creator Highlights",
-      "url": "https://www.youtube.com/watch?v=EmuJgn0pNuo",
-      "published": "2026-12-18T11:26:17+00:00"
-    },
-    {
-      "channel_name": "Kling AI",
-      "category": "AI",
-      "title": "Fantasy Unleashed | Kling 4.5 Preview Creator Highlights",
-      "url": "https://www.youtube.com/watch?v=-Pt9vxzUm0g",
-      "published": "2026-12-18T07:41:49+00:00"
+      "title": "Into the World of Dreams | Kling 4.5 Preview Creator Highlights",
+      "url": "https://www.youtube.com/watch?v=4kPoNJW-9NY",
+      "published": "2026-12-18T11:42:08+00:00"
     }
   ]
 }
