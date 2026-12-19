@@ -1,27 +1,13 @@
 {
-  "checked_at": "2026-12-19T16:23:13.840326+00:00",
-  "new_count": 3,
+  "checked_at": "2026-12-19T20:46:47.881233+00:00",
+  "new_count": 1,
   "videos": [
-    {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Nap time after the fight😂😂 #mma",
-      "url": "https://www.youtube.com/watch?v=ySB2lvDXBrA",
-      "published": "2026-12-19T12:40:51+00:00"
-    },
     {
       "channel_name": "OpenAI",
       "category": "AI",
-      "title": "What would you build inside ChatGPT in one day?",
-      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
-      "published": "2026-12-19T15:00:35+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "This video actually fooled me…",
-      "url": "https://www.youtube.com/watch?v=xgPeFszRqwY",
-      "published": "2026-12-19T14:00:09+00:00"
+      "title": "GPT-6.3 Astra for Developers",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "published": "2026-12-19T17:04:35+00:00"
     }
   ]
 }
