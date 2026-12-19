@@ -1,20 +1,27 @@
 {
-  "checked_at": "2026-12-19T11:20:32.053047+00:00",
-  "new_count": 2,
+  "checked_at": "2026-12-19T16:23:13.840326+00:00",
+  "new_count": 3,
   "videos": [
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "That pop was nasty 🥊😬",
-      "url": "https://www.youtube.com/watch?v=5nK1ssfS2LM",
-      "published": "2026-12-19T04:18:52+00:00"
+      "title": "Nap time after the fight😂😂 #mma",
+      "url": "https://www.youtube.com/watch?v=ySB2lvDXBrA",
+      "published": "2026-12-19T12:40:51+00:00"
     },
     {
-      "channel_name": "Wes Roth",
+      "channel_name": "OpenAI",
       "category": "AI",
-      "title": "Anthropic JUST hit pause (here's why)",
-      "url": "https://www.youtube.com/watch?v=K2axD5iV1TA",
-      "published": "2026-12-19T09:17:53+00:00"
+      "title": "What would you build inside ChatGPT in one day?",
+      "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+      "published": "2026-12-19T15:00:35+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "This video actually fooled me…",
+      "url": "https://www.youtube.com/watch?v=xgPeFszRqwY",
+      "published": "2026-12-19T14:00:09+00:00"
     }
   ]
 }
