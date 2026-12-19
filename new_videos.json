@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-19T03:29:08.480432+00:00",
+  "checked_at": "2026-12-19T11:20:32.053047+00:00",
   "new_count": 2,
   "videos": [
     {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "What’s new with GPT-6.3 Astra?",
-      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "published": "2026-12-18T23:37:19+00:00"
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "That pop was nasty 🥊😬",
+      "url": "https://www.youtube.com/watch?v=5nK1ssfS2LM",
+      "published": "2026-12-19T04:18:52+00:00"
     },
     {
-      "channel_name": "TheAIGRID",
+      "channel_name": "Wes Roth",
       "category": "AI",
-      "title": "ALL Of The TERRIFYING Things GPT-6.3 Can Do (Fully Tested)",
-      "url": "https://www.youtube.com/watch?v=XUwWaM0VRBM",
-      "published": "2026-12-19T01:30:31+00:00"
+      "title": "Anthropic JUST hit pause (here's why)",
+      "url": "https://www.youtube.com/watch?v=K2axD5iV1TA",
+      "published": "2026-12-19T09:17:53+00:00"
     }
   ]
 }
