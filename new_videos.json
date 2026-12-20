@@ -1,13 +1,5 @@
 {
-  "checked_at": "2026-12-19T20:46:47.881233+00:00",
-  "new_count": 1,
-  "videos": [
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "GPT-6.3 Astra for Developers",
-      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-      "published": "2026-12-19T17:04:35+00:00"
-    }
-  ]
+  "checked_at": "2026-12-20T03:10:25.162302+00:00",
+  "new_count": 0,
+  "videos": []
 }
