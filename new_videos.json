@@ -1,5 +1,20 @@
 {
-  "checked_at": "2026-12-20T16:38:09.902647+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-12-20T20:58:56.112592+00:00",
+  "new_count": 2,
+  "videos": [
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Introducing Skydive",
+      "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+      "published": "2026-12-20T19:55:19+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Google's Gemini Helium Just BEAT Claude Opus 5 5",
+      "url": "https://www.youtube.com/watch?v=9U5p2aM5hto",
+      "published": "2026-12-20T18:00:22+00:00"
+    }
+  ]
 }
