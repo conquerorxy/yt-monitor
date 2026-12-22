@@ -1,55 +1,55 @@
 {
-  "checked_at": "2026-12-22T13:18:37.441629+00:00",
+  "checked_at": "2026-12-22T22:40:38.269454+00:00",
   "new_count": 7,
   "videos": [
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "What is this submission called #mma",
-      "url": "https://www.youtube.com/watch?v=DnSulwgG8XI",
-      "published": "2026-12-22T12:07:08+00:00"
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Create live music videos with Skydive",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "published": "2026-12-22T21:00:18+00:00"
     },
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "He was giving him work 🥊",
-      "url": "https://www.youtube.com/watch?v=Zt2tzgZZJws",
-      "published": "2026-12-22T04:01:57+00:00"
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "published": "2026-12-22T19:48:07+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "What's new in ChatGPT for Financial Services",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "published": "2026-12-22T19:47:14+00:00"
+    },
+    {
+      "channel_name": "OpenAI",
+      "category": "AI",
+      "title": "What happens when writing code gets easy?",
+      "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+      "published": "2026-12-22T19:00:30+00:00"
     },
     {
       "channel_name": "Kling AI",
       "category": "AI",
-      "title": "Emotion in Close-Up | Kling 4.5 Preview Creator Highlights",
-      "url": "https://www.youtube.com/watch?v=1WGWt4huIk8",
-      "published": "2026-12-22T12:00:38+00:00"
+      "title": "The Art of Action | Kling 4.5 Preview Creator Highlights",
+      "url": "https://www.youtube.com/watch?v=GSFTVCCWuCE",
+      "published": "2026-12-22T14:00:06+00:00"
     },
     {
       "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "Did OpenAI Just Lock Us Out",
-      "url": "https://www.youtube.com/watch?v=hahRkFMLMgk",
-      "published": "2026-12-22T06:15:20+00:00"
-    },
-    {
-      "channel_name": "MattVidPro AI",
-      "category": "AI",
-      "title": "OpenAI Just Showed Off Its Internal AI Supermodel",
-      "url": "https://www.youtube.com/watch?v=T6gMLSDLb9c",
-      "published": "2026-12-22T00:01:06+00:00"
+      "title": "OpenAI’s New GPT-Ada Is Absolutely INSANE",
+      "url": "https://www.youtube.com/watch?v=EkFoGO3mDOk",
+      "published": "2026-12-22T16:30:14+00:00"
     },
     {
       "channel_name": "Matt Wolfe",
       "category": "AI",
-      "title": "I Asked Claude Opus 5.6 to Impress Me...",
-      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-      "published": "2026-12-22T06:20:38+00:00"
-    },
-    {
-      "channel_name": "Wes Roth",
-      "category": "AI",
-      "title": "here's how to remove ALL guardrails...",
-      "url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
-      "published": "2026-12-22T05:21:35+00:00"
+      "title": "This 3D-Printed “Arm” Is Freakishly Strong",
+      "url": "https://www.youtube.com/watch?v=SIB2b2K161o",
+      "published": "2026-12-22T19:35:10+00:00"
     }
   ]
 }
