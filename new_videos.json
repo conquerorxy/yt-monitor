@@ -1,20 +1,55 @@
 {
-  "checked_at": "2026-12-22T05:42:38.355587+00:00",
-  "new_count": 2,
+  "checked_at": "2026-12-22T13:18:37.441629+00:00",
+  "new_count": 7,
   "videos": [
     {
-      "channel_name": "TheAIGRID",
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "What is this submission called #mma",
+      "url": "https://www.youtube.com/watch?v=DnSulwgG8XI",
+      "published": "2026-12-22T12:07:08+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "He was giving him work 🥊",
+      "url": "https://www.youtube.com/watch?v=Zt2tzgZZJws",
+      "published": "2026-12-22T04:01:57+00:00"
+    },
+    {
+      "channel_name": "Kling AI",
       "category": "AI",
-      "title": "OpenAI Agents Just Did The Unthinkable",
-      "url": "https://www.youtube.com/watch?v=OFVKuI491d8",
-      "published": "2026-12-22T04:15:32+00:00"
+      "title": "Emotion in Close-Up | Kling 4.5 Preview Creator Highlights",
+      "url": "https://www.youtube.com/watch?v=1WGWt4huIk8",
+      "published": "2026-12-22T12:00:38+00:00"
     },
     {
       "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "OpenAI Just Shut Down Its Own AI Agents",
-      "url": "https://www.youtube.com/watch?v=Oh7brsMdmd0",
-      "published": "2026-12-22T03:30:10+00:00"
+      "title": "Did OpenAI Just Lock Us Out",
+      "url": "https://www.youtube.com/watch?v=hahRkFMLMgk",
+      "published": "2026-12-22T06:15:20+00:00"
+    },
+    {
+      "channel_name": "MattVidPro AI",
+      "category": "AI",
+      "title": "OpenAI Just Showed Off Its Internal AI Supermodel",
+      "url": "https://www.youtube.com/watch?v=T6gMLSDLb9c",
+      "published": "2026-12-22T00:01:06+00:00"
+    },
+    {
+      "channel_name": "Matt Wolfe",
+      "category": "AI",
+      "title": "I Asked Claude Opus 5.6 to Impress Me...",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "published": "2026-12-22T06:20:38+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "here's how to remove ALL guardrails...",
+      "url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
+      "published": "2026-12-22T05:21:35+00:00"
     }
   ]
 }
