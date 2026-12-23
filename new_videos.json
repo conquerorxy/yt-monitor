@@ -1,55 +1,20 @@
 {
-  "checked_at": "2026-12-22T22:40:38.269454+00:00",
-  "new_count": 7,
+  "checked_at": "2026-12-23T04:22:43.970263+00:00",
+  "new_count": 2,
   "videos": [
     {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Create live music videos with Skydive",
-      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-      "published": "2026-12-22T21:00:18+00:00"
+      "channel_name": "Kentucky Ballistics",
+      "category": "猎奇",
+      "title": "What Happens If A Bullet Jumps Crimp ???",
+      "url": "https://www.youtube.com/watch?v=QwRpQ_5V3yY",
+      "published": "2026-12-22T23:07:34+00:00"
     },
     {
-      "channel_name": "OpenAI",
+      "channel_name": "Theoretically Media",
       "category": "AI",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
-      "published": "2026-12-22T19:48:07+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "What's new in ChatGPT for Financial Services",
-      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-      "published": "2026-12-22T19:47:14+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "What happens when writing code gets easy?",
-      "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
-      "published": "2026-12-22T19:00:30+00:00"
-    },
-    {
-      "channel_name": "Kling AI",
-      "category": "AI",
-      "title": "The Art of Action | Kling 4.5 Preview Creator Highlights",
-      "url": "https://www.youtube.com/watch?v=GSFTVCCWuCE",
-      "published": "2026-12-22T14:00:06+00:00"
-    },
-    {
-      "channel_name": "TheAIGRID",
-      "category": "AI",
-      "title": "OpenAI’s New GPT-Ada Is Absolutely INSANE",
-      "url": "https://www.youtube.com/watch?v=EkFoGO3mDOk",
-      "published": "2026-12-22T16:30:14+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "This 3D-Printed “Arm” Is Freakishly Strong",
-      "url": "https://www.youtube.com/watch?v=SIB2b2K161o",
-      "published": "2026-12-22T19:35:10+00:00"
+      "title": "Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.6 Hacks",
+      "url": "https://www.youtube.com/watch?v=OZWVFQt2qSo",
+      "published": "2026-12-22T22:45:24+00:00"
     }
   ]
 }
