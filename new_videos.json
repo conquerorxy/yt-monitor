@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-23T04:22:43.970263+00:00",
+  "checked_at": "2026-12-23T12:57:39.949460+00:00",
   "new_count": 2,
   "videos": [
     {
-      "channel_name": "Kentucky Ballistics",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "What Happens If A Bullet Jumps Crimp ???",
-      "url": "https://www.youtube.com/watch?v=QwRpQ_5V3yY",
-      "published": "2026-12-22T23:07:34+00:00"
+      "title": "Scarface Addresses Hate Groups in the Region & Wishes Everyone Happy Holidays",
+      "url": "https://www.youtube.com/watch?v=dLQz4qwcHLw",
+      "published": "2026-12-23T00:34:28+00:00"
     },
     {
-      "channel_name": "Theoretically Media",
+      "channel_name": "MattVidPro AI",
       "category": "AI",
-      "title": "Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.6 Hacks",
-      "url": "https://www.youtube.com/watch?v=OZWVFQt2qSo",
-      "published": "2026-12-22T22:45:24+00:00"
+      "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
+      "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
+      "published": "2026-12-22T23:52:49+00:00"
     }
   ]
 }
