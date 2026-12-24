@@ -1,5 +1,13 @@
 {
-  "checked_at": "2026-12-24T04:30:18.731408+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-12-24T13:02:53.811469+00:00",
+  "new_count": 1,
+  "videos": [
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "He couldn’t continue 🥊",
+      "url": "https://www.youtube.com/watch?v=2aj-JF8VE0E",
+      "published": "2026-12-24T03:40:38+00:00"
+    }
+  ]
 }
