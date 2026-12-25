@@ -1,5 +1,20 @@
 {
-  "checked_at": "2026-12-25T04:09:29.696052+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-12-25T12:55:13.257204+00:00",
+  "new_count": 2,
+  "videos": [
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "*NEW* ’Twas the Fights Before Christmas",
+      "url": "https://www.youtube.com/watch?v=wuEzDRXPyZU",
+      "published": "2026-12-25T02:05:42+00:00"
+    },
+    {
+      "channel_name": "Kling AI",
+      "category": "AI",
+      "title": "Incidentally, It's Christmas",
+      "url": "https://www.youtube.com/watch?v=r85XBo2FO_U",
+      "published": "2026-12-25T03:12:51+00:00"
+    }
+  ]
 }
