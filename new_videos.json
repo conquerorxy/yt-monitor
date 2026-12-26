@@ -1,27 +1,34 @@
 {
-  "checked_at": "2026-12-26T12:15:05.151003+00:00",
-  "new_count": 3,
+  "checked_at": "2026-12-26T21:16:44.142513+00:00",
+  "new_count": 4,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "ONE OF THE MOST MEMORABLE FINISHES FROM BKFC’S EARLY DAYS! 🤯💥",
-      "url": "https://www.youtube.com/watch?v=KjA3eqFbqfY",
-      "published": "2026-12-26T00:58:43+00:00"
+      "title": "OUT COLD IN GLASGOW! 🤯💥 BARRY BOYLE vs KASEEM SALEEM! ⚔️🔥",
+      "url": "https://www.youtube.com/watch?v=bcEuRHqN55Q",
+      "published": "2026-12-26T20:29:12+00:00"
     },
     {
       "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "The prefect way to end Christmas night 🎅 🥊🎄",
-      "url": "https://www.youtube.com/watch?v=5tGtLgaoMCA",
-      "published": "2026-12-26T02:25:28+00:00"
+      "title": "Bro went for a run🏃‍♂️ #mma",
+      "url": "https://www.youtube.com/watch?v=QglPdA2z9dM",
+      "published": "2026-12-26T20:58:34+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "Night night #mma",
+      "url": "https://www.youtube.com/watch?v=4Xf6Ldo0CMQ",
+      "published": "2026-12-26T18:58:13+00:00"
     },
     {
       "channel_name": "TheAIGRID",
       "category": "AI",
-      "title": "Anthropic Just Announced Model 9 Recursive Self Improvement...",
-      "url": "https://www.youtube.com/watch?v=poR_xO-szGc",
-      "published": "2026-12-26T04:15:01+00:00"
+      "title": "Model 7 Is About To Change 2027",
+      "url": "https://www.youtube.com/watch?v=khfXTLDG_go",
+      "published": "2026-12-26T18:15:24+00:00"
     }
   ]
 }
