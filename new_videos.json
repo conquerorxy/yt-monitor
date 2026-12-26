@@ -1,5 +1,27 @@
 {
-  "checked_at": "2026-12-26T04:07:33.920896+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-12-26T12:15:05.151003+00:00",
+  "new_count": 3,
+  "videos": [
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "ONE OF THE MOST MEMORABLE FINISHES FROM BKFC’S EARLY DAYS! 🤯💥",
+      "url": "https://www.youtube.com/watch?v=KjA3eqFbqfY",
+      "published": "2026-12-26T00:58:43+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "The prefect way to end Christmas night 🎅 🥊🎄",
+      "url": "https://www.youtube.com/watch?v=5tGtLgaoMCA",
+      "published": "2026-12-26T02:25:28+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Anthropic Just Announced Model 9 Recursive Self Improvement...",
+      "url": "https://www.youtube.com/watch?v=poR_xO-szGc",
+      "published": "2026-12-26T04:15:01+00:00"
+    }
+  ]
 }
