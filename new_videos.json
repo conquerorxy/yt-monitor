@@ -1,5 +1,27 @@
 {
-  "checked_at": "2026-12-27T03:49:32.627258+00:00",
-  "new_count": 0,
-  "videos": []
+  "checked_at": "2026-12-27T12:28:50.353491+00:00",
+  "new_count": 3,
+  "videos": [
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "LUIS PALOMINO vs TOM SHOAFF! ⚔️🔥 3 knockdowns and a TKO for Palomino’s 5th title defense! 👑",
+      "url": "https://www.youtube.com/watch?v=CG9I5XUySbw",
+      "published": "2026-12-27T02:55:27+00:00"
+    },
+    {
+      "channel_name": "BKFC",
+      "category": "猎奇",
+      "title": "JOSENALDO SILVA GETS DROPPED 3 TIMES, THEN DELIVERS AN INSANE COMEBACK KO! 🤯🔥",
+      "url": "https://www.youtube.com/watch?v=xPEzKl4gQiU",
+      "published": "2026-12-27T00:19:07+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "We May Have Just Witnessed the Beginning of AGI",
+      "url": "https://www.youtube.com/watch?v=TdyQv4GQ7xk",
+      "published": "2026-12-27T00:00:35+00:00"
+    }
+  ]
 }
