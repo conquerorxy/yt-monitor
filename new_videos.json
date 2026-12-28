@@ -1,13 +1,27 @@
 {
-  "checked_at": "2026-12-28T04:14:25.059894+00:00",
-  "new_count": 1,
+  "checked_at": "2026-12-28T15:19:41.777370+00:00",
+  "new_count": 3,
   "videos": [
     {
-      "channel_name": "BKFC",
-      "category": "猎奇",
-      "title": "KARMA HITS DIFFERENT WITHOUT GLOVES 💀",
-      "url": "https://www.youtube.com/watch?v=BXA_PNi99XM",
-      "published": "2026-12-28T02:31:27+00:00"
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Anthropic Just Gave Us A Warning About 2027",
+      "url": "https://www.youtube.com/watch?v=4EVeEtit6bY",
+      "published": "2026-12-28T13:43:20+00:00"
+    },
+    {
+      "channel_name": "TheAIGRID",
+      "category": "AI",
+      "title": "Best AI Image Detector 2026 I Tested 4 on Real vs AI Photos",
+      "url": "https://www.youtube.com/watch?v=kYtR8nS8m-4",
+      "published": "2026-12-28T13:43:05+00:00"
+    },
+    {
+      "channel_name": "Wes Roth",
+      "category": "AI",
+      "title": "Anthropic can't track Claude anymore...",
+      "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+      "published": "2026-12-28T04:57:50+00:00"
     }
   ]
 }
