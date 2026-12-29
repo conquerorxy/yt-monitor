@@ -1,34 +1,27 @@
 {
-  "checked_at": "2026-12-29T01:24:44.499504+00:00",
-  "new_count": 4,
+  "checked_at": "2026-12-29T14:22:29.309794+00:00",
+  "new_count": 3,
   "videos": [
     {
       "channel_name": "BKFC",
       "category": "猎奇",
-      "title": "MATT RUSSO vs JUSTYN MARTINEZ! ⚔️🔥 “RAMBO” dominates and gets the Round 1 finish at BKFC 78!",
-      "url": "https://www.youtube.com/watch?v=XGUktic8SAY",
-      "published": "2026-12-28T18:20:43+00:00"
+      "title": "LEONARDO PERDOMO’S BRUTAL BKFC DEBUT! 💥 12-0. 12 KOs. Next up, a title shot at KM7! 🏆",
+      "url": "https://www.youtube.com/watch?v=Iad84N-gv1o",
+      "published": "2026-12-29T02:16:35+00:00"
     },
     {
-      "channel_name": "Kentucky Ballistics",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "577 T-Rex Makes Massive Hole!",
-      "url": "https://www.youtube.com/watch?v=Jzz7HJxR_YU",
-      "published": "2026-12-28T17:48:23+00:00"
+      "title": "Quick fight #mma",
+      "url": "https://www.youtube.com/watch?v=n-PtkX8ST5Q",
+      "published": "2026-12-29T12:49:40+00:00"
     },
     {
-      "channel_name": "Matt Wolfe",
+      "channel_name": "Wes Roth",
       "category": "AI",
-      "title": "A Little AI News, a Lot of Vibe Coding",
-      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
-      "published": "2026-12-28T21:29:54+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
-      "url": "https://www.youtube.com/watch?v=KlnjMNbRzaQ",
-      "published": "2026-12-28T15:16:20+00:00"
+      "title": "Anthropic just got CAUGHT red handed...",
+      "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+      "published": "2026-12-29T10:57:05+00:00"
     }
   ]
 }
