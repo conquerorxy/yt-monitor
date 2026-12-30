@@ -1,41 +1,20 @@
 {
-  "checked_at": "2026-12-29T22:58:22.617154+00:00",
-  "new_count": 5,
+  "checked_at": "2026-12-30T04:32:31.156920+00:00",
+  "new_count": 2,
   "videos": [
     {
-      "channel_name": "BKFC",
+      "channel_name": "Kentucky Ballistics",
       "category": "猎奇",
-      "title": "BKFC’S TOP 3 KNOCKOUTS OF 2026! 🤯💥 Three absolutely SAVAGE finishes! 🔥",
-      "url": "https://www.youtube.com/watch?v=_bigr6Wrds8",
-      "published": "2026-12-29T19:37:22+00:00"
+      "title": "Two Guns And One Terrible Idea (The Worst Gun Ever Produced!)",
+      "url": "https://www.youtube.com/watch?v=YLwbA0yx4o0",
+      "published": "2026-12-29T23:03:39+00:00"
     },
     {
-      "channel_name": "Street Beefs",
-      "category": "猎奇",
-      "title": "Ref had to step In #mma",
-      "url": "https://www.youtube.com/watch?v=QHYqGSazk5c",
-      "published": "2026-12-29T20:50:13+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
+      "channel_name": "Wes Roth",
       "category": "AI",
-      "title": "10 questions with someone who sees Earth a little differently. 🛰️",
-      "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE",
-      "published": "2026-12-29T19:32:04+00:00"
-    },
-    {
-      "channel_name": "TheAIGRID",
-      "category": "AI",
-      "title": "2027 Is Going To Be Absolutely Insane",
-      "url": "https://www.youtube.com/watch?v=3RJKd9RCxaE",
-      "published": "2026-12-29T14:30:15+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "Why I have mixed feelings about Anthropic...",
-      "url": "https://www.youtube.com/watch?v=JvNhxEwfWo4",
-      "published": "2026-12-29T19:04:50+00:00"
+      "title": "did someone just STEAL Gemini 4...?",
+      "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+      "published": "2026-12-30T02:07:31+00:00"
     }
   ]
 }
