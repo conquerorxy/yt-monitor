@@ -1,41 +1,5 @@
 {
-  "checked_at": "2026-12-30T23:10:19.138206+00:00",
-  "new_count": 5,
-  "videos": [
-    {
-      "channel_name": "Steve Ronin",
-      "category": "猎奇",
-      "title": "Investigating The Missing Families Abandoned Christmas House",
-      "url": "https://www.youtube.com/watch?v=TsfeeJI4WZA",
-      "published": "2026-12-30T21:00:09+00:00"
-    },
-    {
-      "channel_name": "Exploring With Josh",
-      "category": "猎奇",
-      "title": "I've Been Hiding Something…",
-      "url": "https://www.youtube.com/watch?v=uXpvJR4Vzyk",
-      "published": "2026-12-30T17:32:00+00:00"
-    },
-    {
-      "channel_name": "OpenAI",
-      "category": "AI",
-      "title": "Preview iOS apps in Codex Cloud",
-      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-      "published": "2026-12-30T22:48:47+00:00"
-    },
-    {
-      "channel_name": "NVIDIA",
-      "category": "AI",
-      "title": "Las Vegas, we’ll see you soon. 👀",
-      "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc",
-      "published": "2026-12-30T17:24:21+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "I Built A Virtual World to Learn A Language",
-      "url": "https://www.youtube.com/watch?v=5Tkm88jI2ZY",
-      "published": "2026-12-30T22:03:54+00:00"
-    }
-  ]
+  "checked_at": "2026-12-31T04:40:26.596786+00:00",
+  "new_count": 0,
+  "videos": []
 }
