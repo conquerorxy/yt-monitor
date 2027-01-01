@@ -1,20 +1,5 @@
 {
-  "checked_at": "2026-12-31T23:01:22.506003+00:00",
-  "new_count": 2,
-  "videos": [
-    {
-      "channel_name": "Kentucky Ballistics",
-      "category": "猎奇",
-      "title": "20mm Vulcan Vs Demogorgon",
-      "url": "https://www.youtube.com/watch?v=GkjkZ-MuCOs",
-      "published": "2026-12-31T18:25:41+00:00"
-    },
-    {
-      "channel_name": "Matt Wolfe",
-      "category": "AI",
-      "title": "My Biggest 2027 AI Prediction",
-      "url": "https://www.youtube.com/watch?v=rv4Y7M4uGGs",
-      "published": "2026-12-31T15:00:08+00:00"
-    }
-  ]
+  "checked_at": "2027-01-01T04:55:22.402624+00:00",
+  "new_count": 0,
+  "videos": []
 }
