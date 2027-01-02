@@ -1,13 +1,20 @@
 {
-  "checked_at": "2027-01-02T04:27:14.582720+00:00",
-  "new_count": 1,
+  "checked_at": "2027-01-02T12:53:04.823470+00:00",
+  "new_count": 2,
   "videos": [
     {
-      "channel_name": "BKFC",
+      "channel_name": "Street Beefs",
       "category": "猎奇",
-      "title": "BEAR HILL vs BRADY MEISTER! ⚔️🔥 THE BEAR GOES WILD IN THE SQUARED CIRCLE! 🐻💥",
-      "url": "https://www.youtube.com/watch?v=p7QYwvBKYe8",
-      "published": "2027-01-02T03:37:33+00:00"
+      "title": "Submission ends grappling match #mma",
+      "url": "https://www.youtube.com/watch?v=w0KAqNHpGhI",
+      "published": "2027-01-02T11:41:03+00:00"
+    },
+    {
+      "channel_name": "Street Beefs",
+      "category": "猎奇",
+      "title": "Took the whole crowd by surprise 😳🥊",
+      "url": "https://www.youtube.com/watch?v=VksWhvJkunE",
+      "published": "2027-01-02T00:19:29+00:00"
     }
   ]
 }
